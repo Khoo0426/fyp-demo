@@ -1,0 +1,1021 @@
+Loan,Model,Feature,Value,SHAP,LIME,LIME rule
+Loan A: high risk (defaulted),Logistic Regression,term,36.0,-0.05736543517312297,-0.05910535659171354,term=36
+Loan A: high risk (defaulted),Logistic Regression,int_rate,19.05,0.42746393390172327,0.06798100261962756,int_rate > 14.99
+Loan A: high risk (defaulted),Logistic Regression,installment,350.31,-0.004466828067318461,-0.0007419144983207403,229.94 < installment <= 360.38
+Loan A: high risk (defaulted),Logistic Regression,emp_length,10.0,-0.011914296835387058,-0.0019399075815537295,6.00 < emp_length <= 10.00
+Loan A: high risk (defaulted),Logistic Regression,annual_inc,37000.0,-0.043847604490931336,-0.004859182783688779,annual_inc <= 44000.00
+Loan A: high risk (defaulted),Logistic Regression,dti,29.06,0.24175411632028104,0.03422802931537803,dti > 23.12
+Loan A: high risk (defaulted),Logistic Regression,delinq_2yrs,1.0,0.0415000415353417,0.01681388261450802,delinq_2yrs > 0.00
+Loan A: high risk (defaulted),Logistic Regression,inq_last_6mths,1.0,0.0030561164558747956,0.0012969363411237406,0.00 < inq_last_6mths <= 1.00
+Loan A: high risk (defaulted),Logistic Regression,mths_since_last_delinq,19.0,0.006326705932051369,0.0009035651809554526,mths_since_last_delinq <= 32.00
+Loan A: high risk (defaulted),Logistic Regression,mths_since_last_record,129.0,0.0173118190572029,0.0,mths_since_last_record <= 129.00
+Loan A: high risk (defaulted),Logistic Regression,pub_rec,0.0,0.0012281265527414487,0.0006751067372687408,pub_rec <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,revol_bal,32813.0,-0.04754833140476411,-0.009904885116351979,revol_bal > 19393.25
+Loan A: high risk (defaulted),Logistic Regression,revol_util,95.0,0.012398155418948138,0.0031093462953054847,revol_util > 72.70
+Loan A: high risk (defaulted),Logistic Regression,total_acc,38.0,-0.10931143439771139,-0.022665703316867687,total_acc > 31.00
+Loan A: high risk (defaulted),Logistic Regression,collections_12_mths_ex_med,0.0,-0.0021289895756016345,-0.028641165900341378,collections_12_mths_ex_med <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,tot_coll_amt,0.0,-0.0008753707918780697,-0.0045432719674569095,tot_coll_amt <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,total_rev_hi_lim,57100.0,0.008953615515664048,0.0019508293598832205,total_rev_hi_lim > 36300.00
+Loan A: high risk (defaulted),Logistic Regression,acc_open_past_24mths,4.0,-0.004713986733671302,-0.008972168431141344,2.00 < acc_open_past_24mths <= 4.00
+Loan A: high risk (defaulted),Logistic Regression,avg_cur_bal,8395.0,0.01996593003277786,0.003055896400201165,6592.00 < avg_cur_bal <= 16169.50
+Loan A: high risk (defaulted),Logistic Regression,bc_open_to_buy,110.0,-0.0013997845833358497,-0.001052562582005837,bc_open_to_buy <= 1347.50
+Loan A: high risk (defaulted),Logistic Regression,bc_util,99.3,-0.08497339529885128,-0.008722865749770995,bc_util > 85.30
+Loan A: high risk (defaulted),Logistic Regression,mo_sin_old_il_acct,130.0,-0.00011056907237336283,0.000580128417175197,128.00 < mo_sin_old_il_acct <= 148.00
+Loan A: high risk (defaulted),Logistic Regression,mo_sin_old_rev_tl_op,137.0,0.059462643897797166,0.004494935616504815,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan A: high risk (defaulted),Logistic Regression,mo_sin_rcnt_rev_tl_op,3.0,-0.02172734893924572,-0.002826259197662045,mo_sin_rcnt_rev_tl_op <= 4.00
+Loan A: high risk (defaulted),Logistic Regression,mo_sin_rcnt_tl,3.0,0.016794963425119904,0.005548096562669429,mo_sin_rcnt_tl <= 3.00
+Loan A: high risk (defaulted),Logistic Regression,mort_acc,3.0,-0.021900797636118997,-0.0016576613705962925,1.00 < mort_acc <= 3.00
+Loan A: high risk (defaulted),Logistic Regression,mths_since_recent_bc,13.0,0.022636828450342622,0.0037397303839249393,6.00 < mths_since_recent_bc <= 14.00
+Loan A: high risk (defaulted),Logistic Regression,mths_since_recent_bc_dlq,152.0,-0.012459179098400231,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan A: high risk (defaulted),Logistic Regression,mths_since_recent_inq,4.0,0.01257410289767498,0.0027630132311569243,3.00 < mths_since_recent_inq <= 5.00
+Loan A: high risk (defaulted),Logistic Regression,mths_since_recent_revol_delinq,156.0,0.013677531038206686,0.0025248005753216018,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan A: high risk (defaulted),Logistic Regression,num_accts_ever_120_pd,0.0,-0.0008113711739953332,0.000787726734587918,num_accts_ever_120_pd <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,num_actv_bc_tl,6.0,0.04857084162797901,0.0038492017708343608,num_actv_bc_tl > 5.00
+Loan A: high risk (defaulted),Logistic Regression,num_actv_rev_tl,12.0,0.05989927858484924,0.006837535253854506,num_actv_rev_tl > 7.00
+Loan A: high risk (defaulted),Logistic Regression,num_bc_sats,7.0,-0.03696368454372964,-0.010008665573783515,num_bc_sats > 6.00
+Loan A: high risk (defaulted),Logistic Regression,num_bc_tl,12.0,0.06811253619072728,0.021091310399529016,num_bc_tl > 10.00
+Loan A: high risk (defaulted),Logistic Regression,num_il_tl,9.0,3.1592607511463083e-05,-1.7841812185101367e-05,6.00 < num_il_tl <= 10.00
+Loan A: high risk (defaulted),Logistic Regression,num_op_rev_tl,14.0,0.010097652683095974,0.0006080915310779202,num_op_rev_tl > 10.00
+Loan A: high risk (defaulted),Logistic Regression,num_rev_accts,25.0,-0.06473443707721298,-0.012090466604903408,num_rev_accts > 18.00
+Loan A: high risk (defaulted),Logistic Regression,num_sats,16.0,-0.020883504359826242,-0.0025508115514012784,num_sats > 14.00
+Loan A: high risk (defaulted),Logistic Regression,num_tl_120dpd_2m,0.0,4.3890664949882787e-20,0.04286840385277836,num_tl_120dpd_2m <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,num_tl_30dpd,0.0,1.2391789030654026e-19,0.0006247490620958111,num_tl_30dpd <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,num_tl_90g_dpd_24m,0.0,0.004916480676159015,0.008190433495687969,num_tl_90g_dpd_24m <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,num_tl_op_past_12m,3.0,0.0348454504910732,0.005333182759197596,2.00 < num_tl_op_past_12m <= 3.00
+Loan A: high risk (defaulted),Logistic Regression,pct_tl_nvr_dlq,94.0,0.00046346454507988115,0.00319232113495144,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan A: high risk (defaulted),Logistic Regression,percent_bc_gt_75,100.0,0.1245812420733606,0.014049505924999907,percent_bc_gt_75 > 75.00
+Loan A: high risk (defaulted),Logistic Regression,pub_rec_bankruptcies,0.0,0.0006337076381792624,0.004665969505364239,pub_rec_bankruptcies <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,tax_liens,0.0,-0.00039179030831054906,-0.004449538175361697,tax_liens <= 0.00
+Loan A: high risk (defaulted),Logistic Regression,tot_hi_cred_lim,187666.0,-0.01337162941695674,0.002406838853751692,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan A: high risk (defaulted),Logistic Regression,total_bal_ex_mort,40167.0,-0.008797257673385786,-0.0020932919953581095,34229.50 < total_bal_ex_mort <= 55861.00
+Loan A: high risk (defaulted),Logistic Regression,total_bc_limit,16000.0,0.014068300444316494,0.0014705364245181669,13800.00 < total_bc_limit <= 25500.00
+Loan A: high risk (defaulted),Logistic Regression,total_il_high_credit_limit,18066.0,0.04767723236864535,0.006721390140162616,13937.75 < total_il_high_credit_limit <= 28209.00
+Loan A: high risk (defaulted),Logistic Regression,credit_history_months,135.0,-0.051264406514701356,-0.007485241651366999,132.00 < credit_history_months <= 176.00
+Loan A: high risk (defaulted),Logistic Regression,fico_avg,672.0,0.13490364599611,0.023818913429861997,fico_avg <= 672.00
+Loan A: high risk (defaulted),Logistic Regression,int_rate_spread,0.2969565217391299,-0.021504554066566362,-0.0025777578029261006,int_rate_spread > 0.14
+Loan A: high risk (defaulted),Logistic Regression,zip_code_te,0.10221479257641922,-0.0642116174500805,-0.007225417216517739,zip_code_te <= 0.13
+Loan A: high risk (defaulted),Logistic Regression,addr_state_te,0.1592470410757771,0.05495765558262327,0.010605350887514312,addr_state_te > 0.16
+Loan A: high risk (defaulted),Logistic Regression,home_ownership_MORTGAGE,0.0,0.039765385196542775,0.012625866519449191,home_ownership_MORTGAGE=0
+Loan A: high risk (defaulted),Logistic Regression,home_ownership_OTHER,0.0,1.3076165935957449e-20,0.0,home_ownership_OTHER=0
+Loan A: high risk (defaulted),Logistic Regression,home_ownership_OWN,0.0,0.002526640270798443,-0.0013868408960982853,home_ownership_OWN=0
+Loan A: high risk (defaulted),Logistic Regression,home_ownership_RENT,1.0,0.05655463755218286,0.012427267108109288,home_ownership_RENT=1
+Loan A: high risk (defaulted),Logistic Regression,purpose_OTHER,0.0,-0.0007574186966422446,-0.007749838653252745,purpose_OTHER=0
+Loan A: high risk (defaulted),Logistic Regression,purpose_car,0.0,-1.4988757612974803e-19,0.008817483024886526,purpose_car=0
+Loan A: high risk (defaulted),Logistic Regression,purpose_credit_card,0.0,0.017475669361681698,0.011189694018248583,purpose_credit_card=0
+Loan A: high risk (defaulted),Logistic Regression,purpose_debt_consolidation,1.0,0.005891780488398703,0.0024736691038828892,purpose_debt_consolidation=1
+Loan A: high risk (defaulted),Logistic Regression,purpose_home_improvement,0.0,0.0005459589904853186,0.00312791737738508,purpose_home_improvement=0
+Loan A: high risk (defaulted),Logistic Regression,purpose_major_purchase,0.0,-0.0021348521078925578,-0.0113023168506935,purpose_major_purchase=0
+Loan A: high risk (defaulted),Logistic Regression,purpose_medical,0.0,-0.004069964069410421,-0.012416615943093066,purpose_medical=0
+Loan A: high risk (defaulted),Logistic Regression,purpose_other,0.0,-0.0010090517929511472,-0.00594024371529094,purpose_other=0
+Loan A: high risk (defaulted),Logistic Regression,purpose_small_business,0.0,-0.009660407734233831,-0.05457814931521238,purpose_small_business=0
+Loan A: high risk (defaulted),Logistic Regression,verification_status_Not Verified,0.0,0.010958896719604445,0.00647884790903939,verification_status_Not Verified=0
+Loan A: high risk (defaulted),Logistic Regression,verification_status_Source Verified,1.0,0.03610234327565433,0.007141064493406346,verification_status_Source Verified=1
+Loan A: high risk (defaulted),Logistic Regression,verification_status_Verified,0.0,0.006002131442555963,0.002679628691244941,verification_status_Verified=0
+Loan A: high risk (defaulted),Logistic Regression,initial_list_status_f,1.0,-0.0032384665147811424,0.003063574028808822,initial_list_status_f=1
+Loan A: high risk (defaulted),Logistic Regression,emp_length_missing,0.0,-0.035384789022631424,-0.04709229669316345,emp_length_missing=0
+Loan A: high risk (defaulted),Logistic Regression,mths_since_last_record_missing,1.0,-0.01619707719667375,-0.01858920772369853,mths_since_last_record_missing=1
+Loan A: high risk (defaulted),Logistic Regression,mths_since_last_major_derog_missing,0.0,0.03529263608900626,0.004600064319880254,mths_since_last_major_derog_missing=0
+Loan A: high risk (defaulted),Logistic Regression,tot_coll_amt_missing,0.0,0.01427362024602161,0.011879448475352512,tot_coll_amt_missing=0
+Loan A: high risk (defaulted),Logistic Regression,acc_open_past_24mths_missing,0.0,-0.010496037172945217,-0.01406085736655419,acc_open_past_24mths_missing=0
+Loan A: high risk (defaulted),Logistic Regression,mo_sin_old_il_acct_missing,0.0,-0.010706570510909102,-0.01228719501644004,mo_sin_old_il_acct_missing=0
+Loan A: high risk (defaulted),Logistic Regression,mths_since_recent_inq_missing,0.0,0.01895077252441495,0.017802332143890525,mths_since_recent_inq_missing=0
+Loan A: high risk (defaulted),Logistic Regression,num_tl_120dpd_2m_missing,0.0,-0.014948156175720213,-0.017894996185492555,num_tl_120dpd_2m_missing=0
+Loan A: high risk (defaulted),Logistic Regression,installment_to_income,0.11361405405405406,0.11826534995231083,0.03185263918387044,installment_to_income > 0.11
+Loan A: high risk (defaulted),Logistic Regression,revol_bal_to_income,0.8868378378378379,0.03330779340676613,0.0030981452903070254,revol_bal_to_income > 0.31
+Loan A: high risk (defaulted),Logistic Regression,tot_cur_bal_to_income,3.4033513513513514,0.08866846510425651,0.014912599966147421,tot_cur_bal_to_income > 2.57
+Loan A: high risk (defaulted),Logistic Regression,open_acc_ratio,0.42105263157894735,0.0014282106713105472,0.000605140442955269,0.37 < open_acc_ratio <= 0.48
+Loan A: high risk (defaulted),SVM,term,36.0,0.0,-0.07018185477751687,term=36
+Loan A: high risk (defaulted),SVM,int_rate,19.05,0.0617943237536945,0.06860917074306468,int_rate > 14.99
+Loan A: high risk (defaulted),SVM,installment,350.31,0.0,-0.0007894064729700125,229.94 < installment <= 360.38
+Loan A: high risk (defaulted),SVM,emp_length,10.0,0.0,-0.0020398461697489286,6.00 < emp_length <= 10.00
+Loan A: high risk (defaulted),SVM,annual_inc,37000.0,0.0,-0.0032989987196027954,annual_inc <= 44000.00
+Loan A: high risk (defaulted),SVM,dti,29.06,0.03601102372672878,0.03227643061975021,dti > 23.12
+Loan A: high risk (defaulted),SVM,delinq_2yrs,1.0,0.0,0.014129619139096125,delinq_2yrs > 0.00
+Loan A: high risk (defaulted),SVM,inq_last_6mths,1.0,0.0,0.0020660651180616713,0.00 < inq_last_6mths <= 1.00
+Loan A: high risk (defaulted),SVM,mths_since_last_delinq,19.0,0.0,-0.0004053180809417762,mths_since_last_delinq <= 32.00
+Loan A: high risk (defaulted),SVM,mths_since_last_record,129.0,0.0,0.0,mths_since_last_record <= 129.00
+Loan A: high risk (defaulted),SVM,pub_rec,0.0,0.0,-0.0018707134233482126,pub_rec <= 0.00
+Loan A: high risk (defaulted),SVM,revol_bal,32813.0,0.0,-0.009842332535084456,revol_bal > 19393.25
+Loan A: high risk (defaulted),SVM,revol_util,95.0,0.0,0.0054641950735038166,revol_util > 72.70
+Loan A: high risk (defaulted),SVM,total_acc,38.0,0.0,-0.015031703462679008,total_acc > 31.00
+Loan A: high risk (defaulted),SVM,collections_12_mths_ex_med,0.0,0.0,-0.033712062720298565,collections_12_mths_ex_med <= 0.00
+Loan A: high risk (defaulted),SVM,tot_coll_amt,0.0,0.0,-0.005171465849906272,tot_coll_amt <= 0.00
+Loan A: high risk (defaulted),SVM,total_rev_hi_lim,57100.0,0.0,-0.007141476089520182,total_rev_hi_lim > 36300.00
+Loan A: high risk (defaulted),SVM,acc_open_past_24mths,4.0,0.0,-0.010171004231622777,2.00 < acc_open_past_24mths <= 4.00
+Loan A: high risk (defaulted),SVM,avg_cur_bal,8395.0,0.0,0.0019352483246905389,6592.00 < avg_cur_bal <= 16169.50
+Loan A: high risk (defaulted),SVM,bc_open_to_buy,110.0,0.0,-0.00048428672599249215,bc_open_to_buy <= 1347.50
+Loan A: high risk (defaulted),SVM,bc_util,99.3,0.0,-0.00593522743908689,bc_util > 85.30
+Loan A: high risk (defaulted),SVM,mo_sin_old_il_acct,130.0,0.0,0.0008474513741582209,128.00 < mo_sin_old_il_acct <= 148.00
+Loan A: high risk (defaulted),SVM,mo_sin_old_rev_tl_op,137.0,0.0,0.0033089559911271675,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan A: high risk (defaulted),SVM,mo_sin_rcnt_rev_tl_op,3.0,0.0,-0.002573028145253113,mo_sin_rcnt_rev_tl_op <= 4.00
+Loan A: high risk (defaulted),SVM,mo_sin_rcnt_tl,3.0,0.0,0.002362634879579217,mo_sin_rcnt_tl <= 3.00
+Loan A: high risk (defaulted),SVM,mort_acc,3.0,0.0,-0.0016351920770355348,1.00 < mort_acc <= 3.00
+Loan A: high risk (defaulted),SVM,mths_since_recent_bc,13.0,0.0,0.0028348615414098164,6.00 < mths_since_recent_bc <= 14.00
+Loan A: high risk (defaulted),SVM,mths_since_recent_bc_dlq,152.0,0.0,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan A: high risk (defaulted),SVM,mths_since_recent_inq,4.0,0.0,0.0022077752636481427,3.00 < mths_since_recent_inq <= 5.00
+Loan A: high risk (defaulted),SVM,mths_since_recent_revol_delinq,156.0,0.0,0.0019232348274574138,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan A: high risk (defaulted),SVM,num_accts_ever_120_pd,0.0,0.0,0.0012456260097862748,num_accts_ever_120_pd <= 0.00
+Loan A: high risk (defaulted),SVM,num_actv_bc_tl,6.0,0.0,0.0009122087482427245,num_actv_bc_tl > 5.00
+Loan A: high risk (defaulted),SVM,num_actv_rev_tl,12.0,0.013755350224329096,0.011287555802030615,num_actv_rev_tl > 7.00
+Loan A: high risk (defaulted),SVM,num_bc_sats,7.0,0.0,-0.0062283305301024435,num_bc_sats > 6.00
+Loan A: high risk (defaulted),SVM,num_bc_tl,12.0,0.007540320755125202,0.01411563949232171,num_bc_tl > 10.00
+Loan A: high risk (defaulted),SVM,num_il_tl,9.0,0.0,-4.5169441313676494e-05,6.00 < num_il_tl <= 10.00
+Loan A: high risk (defaulted),SVM,num_op_rev_tl,14.0,0.0,-0.00020657200452207548,num_op_rev_tl > 10.00
+Loan A: high risk (defaulted),SVM,num_rev_accts,25.0,0.0,-0.010155873837977976,num_rev_accts > 18.00
+Loan A: high risk (defaulted),SVM,num_sats,16.0,0.0,-0.001426888716285953,num_sats > 14.00
+Loan A: high risk (defaulted),SVM,num_tl_120dpd_2m,0.0,0.0,-0.06519663730943573,num_tl_120dpd_2m <= 0.00
+Loan A: high risk (defaulted),SVM,num_tl_30dpd,0.0,0.0,0.0007255074441816344,num_tl_30dpd <= 0.00
+Loan A: high risk (defaulted),SVM,num_tl_90g_dpd_24m,0.0,0.0,0.009473903916169379,num_tl_90g_dpd_24m <= 0.00
+Loan A: high risk (defaulted),SVM,num_tl_op_past_12m,3.0,0.0,0.005819302787440401,2.00 < num_tl_op_past_12m <= 3.00
+Loan A: high risk (defaulted),SVM,pct_tl_nvr_dlq,94.0,0.0,0.0034320363511884237,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan A: high risk (defaulted),SVM,percent_bc_gt_75,100.0,0.016061785101373207,0.011833571585362697,percent_bc_gt_75 > 75.00
+Loan A: high risk (defaulted),SVM,pub_rec_bankruptcies,0.0,0.0,0.0006213696781950342,pub_rec_bankruptcies <= 0.00
+Loan A: high risk (defaulted),SVM,tax_liens,0.0,0.0,-0.0015862975222215284,tax_liens <= 0.00
+Loan A: high risk (defaulted),SVM,tot_hi_cred_lim,187666.0,0.0,0.0015730341651703436,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan A: high risk (defaulted),SVM,total_bal_ex_mort,40167.0,0.0,-0.0008340082602372431,34229.50 < total_bal_ex_mort <= 55861.00
+Loan A: high risk (defaulted),SVM,total_bc_limit,16000.0,0.0,-0.00026083748907770394,13800.00 < total_bc_limit <= 25500.00
+Loan A: high risk (defaulted),SVM,total_il_high_credit_limit,18066.0,0.0,0.004007912169410078,13937.75 < total_il_high_credit_limit <= 28209.00
+Loan A: high risk (defaulted),SVM,credit_history_months,135.0,0.0,-0.005927871536702332,132.00 < credit_history_months <= 176.00
+Loan A: high risk (defaulted),SVM,fico_avg,672.0,0.013919784460788663,0.01632994031525662,fico_avg <= 672.00
+Loan A: high risk (defaulted),SVM,int_rate_spread,0.2969565217391299,0.0,-0.005255787447435231,int_rate_spread > 0.14
+Loan A: high risk (defaulted),SVM,zip_code_te,0.10221479257641922,0.0,-0.006213926391729685,zip_code_te <= 0.13
+Loan A: high risk (defaulted),SVM,addr_state_te,0.1592470410757771,0.008750712497301836,0.010966404447420416,addr_state_te > 0.16
+Loan A: high risk (defaulted),SVM,home_ownership_MORTGAGE,0.0,0.0,0.01210676944284681,home_ownership_MORTGAGE=0
+Loan A: high risk (defaulted),SVM,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan A: high risk (defaulted),SVM,home_ownership_OWN,0.0,0.0,0.0004157967250611602,home_ownership_OWN=0
+Loan A: high risk (defaulted),SVM,home_ownership_RENT,1.0,0.004705678916457857,0.011822164222526273,home_ownership_RENT=1
+Loan A: high risk (defaulted),SVM,purpose_OTHER,0.0,0.0,-0.007768966821318225,purpose_OTHER=0
+Loan A: high risk (defaulted),SVM,purpose_car,0.0,0.0,0.009284672198815761,purpose_car=0
+Loan A: high risk (defaulted),SVM,purpose_credit_card,0.0,0.0,0.008291581557760712,purpose_credit_card=0
+Loan A: high risk (defaulted),SVM,purpose_debt_consolidation,1.0,0.0,0.002026250296930392,purpose_debt_consolidation=1
+Loan A: high risk (defaulted),SVM,purpose_home_improvement,0.0,0.0,0.003310747473869508,purpose_home_improvement=0
+Loan A: high risk (defaulted),SVM,purpose_major_purchase,0.0,0.0,-0.009493442160820627,purpose_major_purchase=0
+Loan A: high risk (defaulted),SVM,purpose_medical,0.0,0.0,-0.012543040376870323,purpose_medical=0
+Loan A: high risk (defaulted),SVM,purpose_other,0.0,0.0,-0.003302406198765025,purpose_other=0
+Loan A: high risk (defaulted),SVM,purpose_small_business,0.0,0.0,-0.06438878388460327,purpose_small_business=0
+Loan A: high risk (defaulted),SVM,verification_status_Not Verified,0.0,0.0,0.004903309707666921,verification_status_Not Verified=0
+Loan A: high risk (defaulted),SVM,verification_status_Source Verified,1.0,0.0,0.00638006785433863,verification_status_Source Verified=1
+Loan A: high risk (defaulted),SVM,verification_status_Verified,0.0,0.0,0.0008290912198311108,verification_status_Verified=0
+Loan A: high risk (defaulted),SVM,initial_list_status_f,1.0,0.0,0.0009961398067324233,initial_list_status_f=1
+Loan A: high risk (defaulted),SVM,emp_length_missing,0.0,0.0,-0.05203997689750286,emp_length_missing=0
+Loan A: high risk (defaulted),SVM,mths_since_last_record_missing,1.0,0.0,-0.009407834862336236,mths_since_last_record_missing=1
+Loan A: high risk (defaulted),SVM,mths_since_last_major_derog_missing,0.0,0.006373007624122018,0.005389642840075661,mths_since_last_major_derog_missing=0
+Loan A: high risk (defaulted),SVM,tot_coll_amt_missing,0.0,0.0,0.005751543575199811,tot_coll_amt_missing=0
+Loan A: high risk (defaulted),SVM,acc_open_past_24mths_missing,0.0,0.0,-0.002901935251840677,acc_open_past_24mths_missing=0
+Loan A: high risk (defaulted),SVM,mo_sin_old_il_acct_missing,0.0,0.0,-0.005651232846385467,mo_sin_old_il_acct_missing=0
+Loan A: high risk (defaulted),SVM,mths_since_recent_inq_missing,0.0,0.0,0.010041857172865206,mths_since_recent_inq_missing=0
+Loan A: high risk (defaulted),SVM,num_tl_120dpd_2m_missing,0.0,0.0,-0.012315184140369787,num_tl_120dpd_2m_missing=0
+Loan A: high risk (defaulted),SVM,installment_to_income,0.11361405405405406,0.014565864720007078,0.0331609601768561,installment_to_income > 0.11
+Loan A: high risk (defaulted),SVM,revol_bal_to_income,0.8868378378378379,0.0,0.0026351695178709967,revol_bal_to_income > 0.31
+Loan A: high risk (defaulted),SVM,tot_cur_bal_to_income,3.4033513513513514,0.0,0.008086145818846202,tot_cur_bal_to_income > 2.57
+Loan A: high risk (defaulted),SVM,open_acc_ratio,0.42105263157894735,0.0,-7.4668187170596365e-06,0.37 < open_acc_ratio <= 0.48
+Loan A: high risk (defaulted),Random Forest,term,36.0,-0.00488296161775101,-0.0379041367640783,term=36
+Loan A: high risk (defaulted),Random Forest,int_rate,19.05,0.051255867823855716,0.059026545343079814,int_rate > 14.99
+Loan A: high risk (defaulted),Random Forest,installment,350.31,-0.00021131969448576055,-0.002548959196109982,229.94 < installment <= 360.38
+Loan A: high risk (defaulted),Random Forest,emp_length,10.0,-0.0009876090387418133,0.0006853557658028359,6.00 < emp_length <= 10.00
+Loan A: high risk (defaulted),Random Forest,annual_inc,37000.0,0.009848463099594,0.012069032633696864,annual_inc <= 44000.00
+Loan A: high risk (defaulted),Random Forest,dti,29.06,0.013657600085100304,0.019275650058822254,dti > 23.12
+Loan A: high risk (defaulted),Random Forest,delinq_2yrs,1.0,0.00017376611751803244,4.651674058452282e-05,delinq_2yrs > 0.00
+Loan A: high risk (defaulted),Random Forest,inq_last_6mths,1.0,-0.00010542253497700547,0.0014421351209362105,0.00 < inq_last_6mths <= 1.00
+Loan A: high risk (defaulted),Random Forest,mths_since_last_delinq,19.0,0.0006403961259386296,0.001665840559986649,mths_since_last_delinq <= 32.00
+Loan A: high risk (defaulted),Random Forest,mths_since_last_record,129.0,7.146364919470882e-05,0.0,mths_since_last_record <= 129.00
+Loan A: high risk (defaulted),Random Forest,pub_rec,0.0,-9.034110945043736e-06,-0.0010135301139992206,pub_rec <= 0.00
+Loan A: high risk (defaulted),Random Forest,revol_bal,32813.0,-0.0020415364547279272,-0.0002626281060339588,revol_bal > 19393.25
+Loan A: high risk (defaulted),Random Forest,revol_util,95.0,0.004783018996592793,0.004666689562555286,revol_util > 72.70
+Loan A: high risk (defaulted),Random Forest,total_acc,38.0,-0.0003344591704689758,-0.0017338732185937906,total_acc > 31.00
+Loan A: high risk (defaulted),Random Forest,collections_12_mths_ex_med,0.0,-7.037401086921315e-06,-0.006459871818851199,collections_12_mths_ex_med <= 0.00
+Loan A: high risk (defaulted),Random Forest,tot_coll_amt,0.0,-0.00023276960917262117,-0.0041963665976048415,tot_coll_amt <= 0.00
+Loan A: high risk (defaulted),Random Forest,total_rev_hi_lim,57100.0,-0.0032614350979814615,-0.005412729004587006,total_rev_hi_lim > 36300.00
+Loan A: high risk (defaulted),Random Forest,acc_open_past_24mths,4.0,-0.005158931816430891,-0.008347838064782431,2.00 < acc_open_past_24mths <= 4.00
+Loan A: high risk (defaulted),Random Forest,avg_cur_bal,8395.0,0.0012449511676351417,0.0010908243756205924,6592.00 < avg_cur_bal <= 16169.50
+Loan A: high risk (defaulted),Random Forest,bc_open_to_buy,110.0,0.00919043936169281,0.00922586845188693,bc_open_to_buy <= 1347.50
+Loan A: high risk (defaulted),Random Forest,bc_util,99.3,0.005903492286280134,0.005058014348316318,bc_util > 85.30
+Loan A: high risk (defaulted),Random Forest,mo_sin_old_il_acct,130.0,-0.0013873389461830123,-0.0016914807131724044,128.00 < mo_sin_old_il_acct <= 148.00
+Loan A: high risk (defaulted),Random Forest,mo_sin_old_rev_tl_op,137.0,0.0006236233767695145,-0.0005417724454182521,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan A: high risk (defaulted),Random Forest,mo_sin_rcnt_rev_tl_op,3.0,0.0011227521865445262,0.003255555192418265,mo_sin_rcnt_rev_tl_op <= 4.00
+Loan A: high risk (defaulted),Random Forest,mo_sin_rcnt_tl,3.0,0.0032960121726729515,0.004249571749622387,mo_sin_rcnt_tl <= 3.00
+Loan A: high risk (defaulted),Random Forest,mort_acc,3.0,-0.00270360831074883,-0.0009343346202367897,1.00 < mort_acc <= 3.00
+Loan A: high risk (defaulted),Random Forest,mths_since_recent_bc,13.0,0.002508036241252238,0.00149131493601949,6.00 < mths_since_recent_bc <= 14.00
+Loan A: high risk (defaulted),Random Forest,mths_since_recent_bc_dlq,152.0,-0.0002338538904615491,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan A: high risk (defaulted),Random Forest,mths_since_recent_inq,4.0,-0.0005332488226058678,-0.0014999651183763608,3.00 < mths_since_recent_inq <= 5.00
+Loan A: high risk (defaulted),Random Forest,mths_since_recent_revol_delinq,156.0,0.00031215202977382143,-0.0015781817283030272,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan A: high risk (defaulted),Random Forest,num_accts_ever_120_pd,0.0,-0.00016540843151156883,-0.0006437353702549249,num_accts_ever_120_pd <= 0.00
+Loan A: high risk (defaulted),Random Forest,num_actv_bc_tl,6.0,0.0017176245602500012,0.0012496323390459882,num_actv_bc_tl > 5.00
+Loan A: high risk (defaulted),Random Forest,num_actv_rev_tl,12.0,0.004871076210162914,0.006119899020423202,num_actv_rev_tl > 7.00
+Loan A: high risk (defaulted),Random Forest,num_bc_sats,7.0,0.0015055362767702296,0.0020199570351422296,num_bc_sats > 6.00
+Loan A: high risk (defaulted),Random Forest,num_bc_tl,12.0,0.0005510248745913151,0.002732647681396485,num_bc_tl > 10.00
+Loan A: high risk (defaulted),Random Forest,num_il_tl,9.0,-0.00025788418004686994,-0.00015887304084837036,6.00 < num_il_tl <= 10.00
+Loan A: high risk (defaulted),Random Forest,num_op_rev_tl,14.0,0.0019330062620462726,0.00347459712179852,num_op_rev_tl > 10.00
+Loan A: high risk (defaulted),Random Forest,num_rev_accts,25.0,8.73795882604336e-05,9.107825507055601e-05,num_rev_accts > 18.00
+Loan A: high risk (defaulted),Random Forest,num_sats,16.0,-0.00046183519800167285,0.0016975094642684289,num_sats > 14.00
+Loan A: high risk (defaulted),Random Forest,num_tl_120dpd_2m,0.0,0.0,0.008326108611391051,num_tl_120dpd_2m <= 0.00
+Loan A: high risk (defaulted),Random Forest,num_tl_30dpd,0.0,-1.755957739823237e-07,-0.0007711631260630584,num_tl_30dpd <= 0.00
+Loan A: high risk (defaulted),Random Forest,num_tl_90g_dpd_24m,0.0,-3.725575417630102e-05,0.000325052136965433,num_tl_90g_dpd_24m <= 0.00
+Loan A: high risk (defaulted),Random Forest,num_tl_op_past_12m,3.0,0.00488904484459988,0.006410330108654688,2.00 < num_tl_op_past_12m <= 3.00
+Loan A: high risk (defaulted),Random Forest,pct_tl_nvr_dlq,94.0,-0.0012696670269885001,0.000998604026699028,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan A: high risk (defaulted),Random Forest,percent_bc_gt_75,100.0,0.0038524963574963597,0.0029733898851468815,percent_bc_gt_75 > 75.00
+Loan A: high risk (defaulted),Random Forest,pub_rec_bankruptcies,0.0,-0.00012246380004921612,-0.0008945187905706867,pub_rec_bankruptcies <= 0.00
+Loan A: high risk (defaulted),Random Forest,tax_liens,0.0,-7.119912367801642e-06,0.0003239959864010032,tax_liens <= 0.00
+Loan A: high risk (defaulted),Random Forest,tot_hi_cred_lim,187666.0,-0.00382654171390567,-0.0024956472146281236,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan A: high risk (defaulted),Random Forest,total_bal_ex_mort,40167.0,5.1133607472903475e-05,-0.0008675817882075918,34229.50 < total_bal_ex_mort <= 55861.00
+Loan A: high risk (defaulted),Random Forest,total_bc_limit,16000.0,-0.0034310202690479626,-0.0059547742660948045,13800.00 < total_bc_limit <= 25500.00
+Loan A: high risk (defaulted),Random Forest,total_il_high_credit_limit,18066.0,0.0009355159635181836,-0.0011069757752675629,13937.75 < total_il_high_credit_limit <= 28209.00
+Loan A: high risk (defaulted),Random Forest,credit_history_months,135.0,0.002858366313624524,0.0007229882805308614,132.00 < credit_history_months <= 176.00
+Loan A: high risk (defaulted),Random Forest,fico_avg,672.0,0.010727660012578567,0.012730816092084308,fico_avg <= 672.00
+Loan A: high risk (defaulted),Random Forest,int_rate_spread,0.2969565217391299,-0.0002223775892055924,-0.00039840313021118886,int_rate_spread > 0.14
+Loan A: high risk (defaulted),Random Forest,zip_code_te,0.10221479257641922,-0.0027486433202077633,-0.004089145907739041,zip_code_te <= 0.13
+Loan A: high risk (defaulted),Random Forest,addr_state_te,0.1592470410757771,0.002163309751935622,0.0051327271021224695,addr_state_te > 0.16
+Loan A: high risk (defaulted),Random Forest,home_ownership_MORTGAGE,0.0,0.0020245402046635153,0.004794082337485152,home_ownership_MORTGAGE=0
+Loan A: high risk (defaulted),Random Forest,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan A: high risk (defaulted),Random Forest,home_ownership_OWN,0.0,4.241746457494357e-06,-0.0027592451110208327,home_ownership_OWN=0
+Loan A: high risk (defaulted),Random Forest,home_ownership_RENT,1.0,0.0025217386525414427,0.00326401282889438,home_ownership_RENT=1
+Loan A: high risk (defaulted),Random Forest,purpose_OTHER,0.0,-1.564437063422835e-05,-0.001203785463289485,purpose_OTHER=0
+Loan A: high risk (defaulted),Random Forest,purpose_car,0.0,-1.9458561847247006e-09,0.006882854578022473,purpose_car=0
+Loan A: high risk (defaulted),Random Forest,purpose_credit_card,0.0,0.00024754491251982743,0.0013118739295152214,purpose_credit_card=0
+Loan A: high risk (defaulted),Random Forest,purpose_debt_consolidation,1.0,2.6834279950931246e-05,0.00017500947257293904,purpose_debt_consolidation=1
+Loan A: high risk (defaulted),Random Forest,purpose_home_improvement,0.0,-5.557731840919469e-06,0.002003800777782922,purpose_home_improvement=0
+Loan A: high risk (defaulted),Random Forest,purpose_major_purchase,0.0,-3.6172299642326077e-06,-0.0040233602738785745,purpose_major_purchase=0
+Loan A: high risk (defaulted),Random Forest,purpose_medical,0.0,-8.362454089626637e-06,0.002632627671936374,purpose_medical=0
+Loan A: high risk (defaulted),Random Forest,purpose_other,0.0,-8.115027663315789e-06,-0.0019139928188421028,purpose_other=0
+Loan A: high risk (defaulted),Random Forest,purpose_small_business,0.0,-0.00010329371652044716,-0.003800157607472387,purpose_small_business=0
+Loan A: high risk (defaulted),Random Forest,verification_status_Not Verified,0.0,0.0021795268313417365,0.003411557641767334,verification_status_Not Verified=0
+Loan A: high risk (defaulted),Random Forest,verification_status_Source Verified,1.0,-0.00010151832194685824,-0.00045459229777677635,verification_status_Source Verified=1
+Loan A: high risk (defaulted),Random Forest,verification_status_Verified,0.0,-0.0029806224473402617,-0.0018754203497999722,verification_status_Verified=0
+Loan A: high risk (defaulted),Random Forest,initial_list_status_f,1.0,0.00014140233428668346,0.001573979186294363,initial_list_status_f=1
+Loan A: high risk (defaulted),Random Forest,emp_length_missing,0.0,-0.0005538022427508734,-0.008430664921847991,emp_length_missing=0
+Loan A: high risk (defaulted),Random Forest,mths_since_last_record_missing,1.0,-0.00014548234438102343,0.0004169648208724473,mths_since_last_record_missing=1
+Loan A: high risk (defaulted),Random Forest,mths_since_last_major_derog_missing,0.0,0.0002493457022933625,-0.00028198868052660956,mths_since_last_major_derog_missing=0
+Loan A: high risk (defaulted),Random Forest,tot_coll_amt_missing,0.0,-5.2077340351679684e-05,-0.0016797474481059942,tot_coll_amt_missing=0
+Loan A: high risk (defaulted),Random Forest,acc_open_past_24mths_missing,0.0,-7.490337403407166e-05,-0.0001527773466454292,acc_open_past_24mths_missing=0
+Loan A: high risk (defaulted),Random Forest,mo_sin_old_il_acct_missing,0.0,-8.635520003243815e-05,-0.0020878946070596017,mo_sin_old_il_acct_missing=0
+Loan A: high risk (defaulted),Random Forest,mths_since_recent_inq_missing,0.0,0.00012868427048882332,0.0014986819688970654,mths_since_recent_inq_missing=0
+Loan A: high risk (defaulted),Random Forest,num_tl_120dpd_2m_missing,0.0,-0.00011271722347461952,-0.0012016882654723956,num_tl_120dpd_2m_missing=0
+Loan A: high risk (defaulted),Random Forest,installment_to_income,0.11361405405405406,0.009082094829261419,0.024432951199752494,installment_to_income > 0.11
+Loan A: high risk (defaulted),Random Forest,revol_bal_to_income,0.8868378378378379,0.009508618560546913,0.006061813179486393,revol_bal_to_income > 0.31
+Loan A: high risk (defaulted),Random Forest,tot_cur_bal_to_income,3.4033513513513514,-0.0018337798740503443,-0.0007539249721313511,tot_cur_bal_to_income > 2.57
+Loan A: high risk (defaulted),Random Forest,open_acc_ratio,0.42105263157894735,-1.5294795838624557e-05,-0.0036621659912802525,0.37 < open_acc_ratio <= 0.48
+Loan A: high risk (defaulted),XGBoost,term,36.0,-0.01122407020137478,-0.05117290897500936,term=36
+Loan A: high risk (defaulted),XGBoost,int_rate,19.05,0.07235417059144464,0.080130426625646,int_rate > 14.99
+Loan A: high risk (defaulted),XGBoost,installment,350.31,0.0008408826750998394,-0.0032181109875666835,229.94 < installment <= 360.38
+Loan A: high risk (defaulted),XGBoost,emp_length,10.0,-0.0017972890964629976,-0.0033843516353389102,6.00 < emp_length <= 10.00
+Loan A: high risk (defaulted),XGBoost,annual_inc,37000.0,0.011973497563347502,0.01380485036126888,annual_inc <= 44000.00
+Loan A: high risk (defaulted),XGBoost,dti,29.06,0.03189730026199662,0.029434955700385203,dti > 23.12
+Loan A: high risk (defaulted),XGBoost,delinq_2yrs,1.0,0.00017373142911544028,0.0008258352211363447,delinq_2yrs > 0.00
+Loan A: high risk (defaulted),XGBoost,inq_last_6mths,1.0,-0.0035149610924504514,-0.000977826431464867,0.00 < inq_last_6mths <= 1.00
+Loan A: high risk (defaulted),XGBoost,mths_since_last_delinq,19.0,0.003336952230921865,0.008416370833315768,mths_since_last_delinq <= 32.00
+Loan A: high risk (defaulted),XGBoost,mths_since_last_record,129.0,0.0004117295851120519,0.0,mths_since_last_record <= 129.00
+Loan A: high risk (defaulted),XGBoost,pub_rec,0.0,-7.3612739946238e-05,-0.000686488926742335,pub_rec <= 0.00
+Loan A: high risk (defaulted),XGBoost,revol_bal,32813.0,-0.002510539039756859,-0.0006048453956986353,revol_bal > 19393.25
+Loan A: high risk (defaulted),XGBoost,revol_util,95.0,0.006628901998173164,0.006503375954279865,revol_util > 72.70
+Loan A: high risk (defaulted),XGBoost,total_acc,38.0,-0.0006228705433835426,-0.0026162668057170893,total_acc > 31.00
+Loan A: high risk (defaulted),XGBoost,collections_12_mths_ex_med,0.0,-6.971195400238199e-05,-0.015481344048736427,collections_12_mths_ex_med <= 0.00
+Loan A: high risk (defaulted),XGBoost,tot_coll_amt,0.0,-0.00017725571062641082,-0.0037422968777696235,tot_coll_amt <= 0.00
+Loan A: high risk (defaulted),XGBoost,total_rev_hi_lim,57100.0,-0.00034894207856905066,-0.00399905349101615,total_rev_hi_lim > 36300.00
+Loan A: high risk (defaulted),XGBoost,acc_open_past_24mths,4.0,-3.667536020811466e-05,-0.011211572714040035,2.00 < acc_open_past_24mths <= 4.00
+Loan A: high risk (defaulted),XGBoost,avg_cur_bal,8395.0,0.004736031705017053,0.0052489733376708285,6592.00 < avg_cur_bal <= 16169.50
+Loan A: high risk (defaulted),XGBoost,bc_open_to_buy,110.0,0.003990422987497152,0.0070010088892886214,bc_open_to_buy <= 1347.50
+Loan A: high risk (defaulted),XGBoost,bc_util,99.3,0.00924003746050195,0.0045682294413628985,bc_util > 85.30
+Loan A: high risk (defaulted),XGBoost,mo_sin_old_il_acct,130.0,-0.0015898217259530869,-0.0026621930611013603,128.00 < mo_sin_old_il_acct <= 148.00
+Loan A: high risk (defaulted),XGBoost,mo_sin_old_rev_tl_op,137.0,0.0031900741751242547,0.0008788118233273351,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan A: high risk (defaulted),XGBoost,mo_sin_rcnt_rev_tl_op,3.0,-0.00919088992189433,-0.005610216605067712,mo_sin_rcnt_rev_tl_op <= 4.00
+Loan A: high risk (defaulted),XGBoost,mo_sin_rcnt_tl,3.0,0.00649734300118265,0.011880901188458328,mo_sin_rcnt_tl <= 3.00
+Loan A: high risk (defaulted),XGBoost,mort_acc,3.0,-0.004830297325586588,0.00029259955775801436,1.00 < mort_acc <= 3.00
+Loan A: high risk (defaulted),XGBoost,mths_since_recent_bc,13.0,0.005370199650536501,0.005262552425822287,6.00 < mths_since_recent_bc <= 14.00
+Loan A: high risk (defaulted),XGBoost,mths_since_recent_bc_dlq,152.0,-0.0008712043767605541,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan A: high risk (defaulted),XGBoost,mths_since_recent_inq,4.0,-0.0034677333656190964,-0.004041706467887168,3.00 < mths_since_recent_inq <= 5.00
+Loan A: high risk (defaulted),XGBoost,mths_since_recent_revol_delinq,156.0,0.0022835559765087086,0.00103164765123682,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan A: high risk (defaulted),XGBoost,num_accts_ever_120_pd,0.0,-0.0002640111817771528,-0.0022879728770156464,num_accts_ever_120_pd <= 0.00
+Loan A: high risk (defaulted),XGBoost,num_actv_bc_tl,6.0,0.003837657134960383,0.003110157983188155,num_actv_bc_tl > 5.00
+Loan A: high risk (defaulted),XGBoost,num_actv_rev_tl,12.0,0.0035491070778615663,0.009202027234045984,num_actv_rev_tl > 7.00
+Loan A: high risk (defaulted),XGBoost,num_bc_sats,7.0,0.00228202757795566,0.0017479208235979418,num_bc_sats > 6.00
+Loan A: high risk (defaulted),XGBoost,num_bc_tl,12.0,0.0030813177521780357,0.014020711990261841,num_bc_tl > 10.00
+Loan A: high risk (defaulted),XGBoost,num_il_tl,9.0,0.001667566082773312,0.0025680964697541355,6.00 < num_il_tl <= 10.00
+Loan A: high risk (defaulted),XGBoost,num_op_rev_tl,14.0,3.9212808555206394e-05,0.0013459846433678624,num_op_rev_tl > 10.00
+Loan A: high risk (defaulted),XGBoost,num_rev_accts,25.0,-0.002948823443967687,-0.00872279244724186,num_rev_accts > 18.00
+Loan A: high risk (defaulted),XGBoost,num_sats,16.0,-0.0038962984326838036,-0.0026597643568813585,num_sats > 14.00
+Loan A: high risk (defaulted),XGBoost,num_tl_120dpd_2m,0.0,0.0,0.018402591728414814,num_tl_120dpd_2m <= 0.00
+Loan A: high risk (defaulted),XGBoost,num_tl_30dpd,0.0,0.0,0.012226515549127815,num_tl_30dpd <= 0.00
+Loan A: high risk (defaulted),XGBoost,num_tl_90g_dpd_24m,0.0,-6.003054304122819e-06,0.002841278150814408,num_tl_90g_dpd_24m <= 0.00
+Loan A: high risk (defaulted),XGBoost,num_tl_op_past_12m,3.0,0.007708801018861191,0.005828926190077294,2.00 < num_tl_op_past_12m <= 3.00
+Loan A: high risk (defaulted),XGBoost,pct_tl_nvr_dlq,94.0,-0.0010752942142039962,0.001545702555246917,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan A: high risk (defaulted),XGBoost,percent_bc_gt_75,100.0,0.0055341310194586745,0.0026312456675364553,percent_bc_gt_75 > 75.00
+Loan A: high risk (defaulted),XGBoost,pub_rec_bankruptcies,0.0,-2.6915726432739715e-05,-0.0014180741323580603,pub_rec_bankruptcies <= 0.00
+Loan A: high risk (defaulted),XGBoost,tax_liens,0.0,-1.2682868542173244e-05,-0.0008294303179410213,tax_liens <= 0.00
+Loan A: high risk (defaulted),XGBoost,tot_hi_cred_lim,187666.0,-0.003753620533869674,-0.00042025443622000164,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan A: high risk (defaulted),XGBoost,total_bal_ex_mort,40167.0,-0.00020525747959088646,-0.001482806153143756,34229.50 < total_bal_ex_mort <= 55861.00
+Loan A: high risk (defaulted),XGBoost,total_bc_limit,16000.0,-0.00871375041058489,-0.007345305230193515,13800.00 < total_bc_limit <= 25500.00
+Loan A: high risk (defaulted),XGBoost,total_il_high_credit_limit,18066.0,0.012490496696257538,0.0008872531462816485,13937.75 < total_il_high_credit_limit <= 28209.00
+Loan A: high risk (defaulted),XGBoost,credit_history_months,135.0,0.002661033412685455,0.002427760854599181,132.00 < credit_history_months <= 176.00
+Loan A: high risk (defaulted),XGBoost,fico_avg,672.0,0.009587539251393405,0.025723529391477346,fico_avg <= 672.00
+Loan A: high risk (defaulted),XGBoost,int_rate_spread,0.2969565217391299,-0.007904154509548301,-0.00967148822250905,int_rate_spread > 0.14
+Loan A: high risk (defaulted),XGBoost,zip_code_te,0.10221479257641922,-0.011402020254769905,-0.011915524572193723,zip_code_te <= 0.13
+Loan A: high risk (defaulted),XGBoost,addr_state_te,0.1592470410757771,0.006491292328412288,0.010172674486631663,addr_state_te > 0.16
+Loan A: high risk (defaulted),XGBoost,home_ownership_MORTGAGE,0.0,0.0038780229679771226,0.009390503805658524,home_ownership_MORTGAGE=0
+Loan A: high risk (defaulted),XGBoost,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan A: high risk (defaulted),XGBoost,home_ownership_OWN,0.0,0.00012011625733280257,-0.00328899788145537,home_ownership_OWN=0
+Loan A: high risk (defaulted),XGBoost,home_ownership_RENT,1.0,0.011799859991591867,0.013183363894898091,home_ownership_RENT=1
+Loan A: high risk (defaulted),XGBoost,purpose_OTHER,0.0,-7.328940710999841e-06,0.001133010540620501,purpose_OTHER=0
+Loan A: high risk (defaulted),XGBoost,purpose_car,0.0,0.0,0.008756016519337396,purpose_car=0
+Loan A: high risk (defaulted),XGBoost,purpose_credit_card,0.0,0.0010282392765199617,0.0035531289930440793,purpose_credit_card=0
+Loan A: high risk (defaulted),XGBoost,purpose_debt_consolidation,1.0,0.0005237394696350711,0.0010657225307381525,purpose_debt_consolidation=1
+Loan A: high risk (defaulted),XGBoost,purpose_home_improvement,0.0,0.00013132946265507735,0.0038604231250908084,purpose_home_improvement=0
+Loan A: high risk (defaulted),XGBoost,purpose_major_purchase,0.0,0.0,-0.0063881155148489905,purpose_major_purchase=0
+Loan A: high risk (defaulted),XGBoost,purpose_medical,0.0,-0.00034472240124827093,-0.005176407518215107,purpose_medical=0
+Loan A: high risk (defaulted),XGBoost,purpose_other,0.0,2.0343106099321282e-05,-0.00199316530405627,purpose_other=0
+Loan A: high risk (defaulted),XGBoost,purpose_small_business,0.0,-0.0011998467621758256,-0.03767769392887386,purpose_small_business=0
+Loan A: high risk (defaulted),XGBoost,verification_status_Not Verified,0.0,0.0022252512470996156,0.005466218875710399,verification_status_Not Verified=0
+Loan A: high risk (defaulted),XGBoost,verification_status_Source Verified,1.0,0.00151425823974308,0.003107120067260543,verification_status_Source Verified=1
+Loan A: high risk (defaulted),XGBoost,verification_status_Verified,0.0,0.000227331930442044,0.0011534072089682287,verification_status_Verified=0
+Loan A: high risk (defaulted),XGBoost,initial_list_status_f,1.0,4.365625910935478e-05,0.0025549666840393465,initial_list_status_f=1
+Loan A: high risk (defaulted),XGBoost,emp_length_missing,0.0,-0.00481855434926508,-0.03766386334746182,emp_length_missing=0
+Loan A: high risk (defaulted),XGBoost,mths_since_last_record_missing,1.0,-1.927406877791945e-06,0.0001796362912369111,mths_since_last_record_missing=1
+Loan A: high risk (defaulted),XGBoost,mths_since_last_major_derog_missing,0.0,0.0006006270499600883,-0.0014525745806434833,mths_since_last_major_derog_missing=0
+Loan A: high risk (defaulted),XGBoost,tot_coll_amt_missing,0.0,-1.9057288878444217e-05,-0.002461436298311463,tot_coll_amt_missing=0
+Loan A: high risk (defaulted),XGBoost,acc_open_past_24mths_missing,0.0,-9.067833742474919e-06,9.94361953887315e-05,acc_open_past_24mths_missing=0
+Loan A: high risk (defaulted),XGBoost,mo_sin_old_il_acct_missing,0.0,-2.1349731391400028e-05,-0.001985570633211165,mo_sin_old_il_acct_missing=0
+Loan A: high risk (defaulted),XGBoost,mths_since_recent_inq_missing,0.0,0.00045034705334900303,0.006493003381840065,mths_since_recent_inq_missing=0
+Loan A: high risk (defaulted),XGBoost,num_tl_120dpd_2m_missing,0.0,-0.0002624494021081397,-0.003940721589533905,num_tl_120dpd_2m_missing=0
+Loan A: high risk (defaulted),XGBoost,installment_to_income,0.11361405405405406,0.012724372678349131,0.02547435138327223,installment_to_income > 0.11
+Loan A: high risk (defaulted),XGBoost,revol_bal_to_income,0.8868378378378379,0.01297700095614863,-0.000660887085309071,revol_bal_to_income > 0.31
+Loan A: high risk (defaulted),XGBoost,tot_cur_bal_to_income,3.4033513513513514,-0.0009524352586058356,0.00030485777549502883,tot_cur_bal_to_income > 2.57
+Loan A: high risk (defaulted),XGBoost,open_acc_ratio,0.42105263157894735,0.0012855316211228748,-0.0023212607739554482,0.37 < open_acc_ratio <= 0.48
+Loan B: low risk (repaid),Logistic Regression,term,36.0,-0.05736543517312297,-0.05701878722282915,term=36
+Loan B: low risk (repaid),Logistic Regression,int_rate,5.32,-0.5110332457632205,-0.04704103382913825,int_rate <= 9.17
+Loan B: low risk (repaid),Logistic Regression,installment,843.22,0.02661755597053411,0.005330346778834815,installment > 563.17
+Loan B: low risk (repaid),Logistic Regression,emp_length,10.0,-0.011914296835387058,-0.002633283820093517,6.00 < emp_length <= 10.00
+Loan B: low risk (repaid),Logistic Regression,annual_inc,212000.0,0.16644638564328776,0.009787516911830451,annual_inc > 87101.25
+Loan B: low risk (repaid),Logistic Regression,dti,15.41,-0.02502441231215947,-0.009436081202446616,11.60 < dti <= 17.21
+Loan B: low risk (repaid),Logistic Regression,delinq_2yrs,0.0,-0.043193920781682195,-0.017838784933586645,delinq_2yrs <= 0.00
+Loan B: low risk (repaid),Logistic Regression,inq_last_6mths,0.0,-0.030900733053845126,-0.006161636277311771,inq_last_6mths <= 0.00
+Loan B: low risk (repaid),Logistic Regression,mths_since_last_delinq,156.0,-0.004007844117919271,-0.00018016821683932693,32.00 < mths_since_last_delinq <= 156.00
+Loan B: low risk (repaid),Logistic Regression,mths_since_last_record,129.0,0.0173118190572029,0.0,mths_since_last_record <= 129.00
+Loan B: low risk (repaid),Logistic Regression,pub_rec,0.0,0.0012281265527414487,0.003845433578071153,pub_rec <= 0.00
+Loan B: low risk (repaid),Logistic Regression,revol_bal,31688.0,-0.04422134309433628,-0.008385183950328593,revol_bal > 19393.25
+Loan B: low risk (repaid),Logistic Regression,revol_util,61.6,0.0015465204348583115,-0.0017417310639617038,55.10 < revol_util <= 72.70
+Loan B: low risk (repaid),Logistic Regression,total_acc,34.0,-0.0746643870450295,-0.022292493731532644,total_acc > 31.00
+Loan B: low risk (repaid),Logistic Regression,collections_12_mths_ex_med,0.0,-0.0021289895756016345,-0.019198339296870703,collections_12_mths_ex_med <= 0.00
+Loan B: low risk (repaid),Logistic Regression,tot_coll_amt,0.0,-0.0008753707918780697,-0.004911975310251556,tot_coll_amt <= 0.00
+Loan B: low risk (repaid),Logistic Regression,total_rev_hi_lim,51400.0,0.00715258864300185,0.0010590019266654741,total_rev_hi_lim > 36300.00
+Loan B: low risk (repaid),Logistic Regression,acc_open_past_24mths,5.0,0.0476636436404543,0.00661321102660782,4.00 < acc_open_past_24mths <= 6.00
+Loan B: low risk (repaid),Logistic Regression,avg_cur_bal,32097.0,-0.11264735593058713,-0.017873474503801126,avg_cur_bal > 16169.50
+Loan B: low risk (repaid),Logistic Regression,bc_open_to_buy,15749.0,0.0015809739930986956,0.0005567909274762191,bc_open_to_buy > 9421.00
+Loan B: low risk (repaid),Logistic Regression,bc_util,65.7,-0.0002571742424925226,0.00024454511546812696,45.20 < bc_util <= 67.20
+Loan B: low risk (repaid),Logistic Regression,mo_sin_old_il_acct,134.0,-0.0002657537353535212,-0.0010760179686887669,128.00 < mo_sin_old_il_acct <= 148.00
+Loan B: low risk (repaid),Logistic Regression,mo_sin_old_rev_tl_op,258.0,-0.09780467657506528,-0.02390713182977911,mo_sin_old_rev_tl_op > 222.00
+Loan B: low risk (repaid),Logistic Regression,mo_sin_rcnt_rev_tl_op,6.0,-0.014986702939479726,-0.001988551016291017,4.00 < mo_sin_rcnt_rev_tl_op <= 8.00
+Loan B: low risk (repaid),Logistic Regression,mo_sin_rcnt_tl,6.0,0.005817863147263757,0.0015358687109629943,3.00 < mo_sin_rcnt_tl <= 6.00
+Loan B: low risk (repaid),Logistic Regression,mort_acc,3.0,-0.021900797636118997,-0.0009920504212338826,1.00 < mort_acc <= 3.00
+Loan B: low risk (repaid),Logistic Regression,mths_since_recent_bc,6.0,0.03769935688688239,0.009134855258194942,mths_since_recent_bc <= 6.00
+Loan B: low risk (repaid),Logistic Regression,mths_since_recent_bc_dlq,152.0,-0.012459179098400231,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan B: low risk (repaid),Logistic Regression,mths_since_recent_inq,12.0,-0.043002042506413325,-0.010524053448197311,mths_since_recent_inq > 9.00
+Loan B: low risk (repaid),Logistic Regression,mths_since_recent_revol_delinq,156.0,0.013677531038206686,0.003743684072234101,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan B: low risk (repaid),Logistic Regression,num_accts_ever_120_pd,0.0,-0.0008113711739953332,0.0005623301589814014,num_accts_ever_120_pd <= 0.00
+Loan B: low risk (repaid),Logistic Regression,num_actv_bc_tl,5.0,0.031036241762282615,0.002570969223739604,3.00 < num_actv_bc_tl <= 5.00
+Loan B: low risk (repaid),Logistic Regression,num_actv_rev_tl,7.0,0.015331362971122127,-0.0009505663143326167,5.00 < num_actv_rev_tl <= 7.00
+Loan B: low risk (repaid),Logistic Regression,num_bc_sats,6.0,-0.024261387449664475,-0.004330653408037842,4.00 < num_bc_sats <= 6.00
+Loan B: low risk (repaid),Logistic Regression,num_bc_tl,15.0,0.12409544264885929,0.023810960681139342,num_bc_tl > 10.00
+Loan B: low risk (repaid),Logistic Regression,num_il_tl,11.0,-0.00031943636483812654,-0.00034713086768863494,num_il_tl > 10.00
+Loan B: low risk (repaid),Logistic Regression,num_op_rev_tl,9.0,0.0022334371978187354,-0.0016030254148167423,7.00 < num_op_rev_tl <= 10.00
+Loan B: low risk (repaid),Logistic Regression,num_rev_accts,20.0,-0.033552145614200946,-0.011566876608734835,num_rev_accts > 18.00
+Loan B: low risk (repaid),Logistic Regression,num_sats,16.0,-0.020883504359826242,-0.0038730141438892006,num_sats > 14.00
+Loan B: low risk (repaid),Logistic Regression,num_tl_120dpd_2m,0.0,4.3890664949882787e-20,0.03883641129750588,num_tl_120dpd_2m <= 0.00
+Loan B: low risk (repaid),Logistic Regression,num_tl_30dpd,0.0,1.2391789030654026e-19,-0.004382436694158581,num_tl_30dpd <= 0.00
+Loan B: low risk (repaid),Logistic Regression,num_tl_90g_dpd_24m,0.0,0.004916480676159015,0.0070533976766027845,num_tl_90g_dpd_24m <= 0.00
+Loan B: low risk (repaid),Logistic Regression,num_tl_op_past_12m,4.0,0.0654116351323655,0.010041066774040552,num_tl_op_past_12m > 3.00
+Loan B: low risk (repaid),Logistic Regression,pct_tl_nvr_dlq,100.0,0.031708265336981845,0.0040577284346262855,98.00 < pct_tl_nvr_dlq <= 100.00
+Loan B: low risk (repaid),Logistic Regression,percent_bc_gt_75,33.3,-0.04651019356930849,-0.005781118030838015,22.20 < percent_bc_gt_75 <= 50.00
+Loan B: low risk (repaid),Logistic Regression,pub_rec_bankruptcies,0.0,0.0006337076381792624,0.003443828132010551,pub_rec_bankruptcies <= 0.00
+Loan B: low risk (repaid),Logistic Regression,tax_liens,0.0,-0.00039179030831054906,-0.005545202259354007,tax_liens <= 0.00
+Loan B: low risk (repaid),Logistic Regression,tot_hi_cred_lim,536035.0,-0.12532642817893302,-0.012416652214712734,tot_hi_cred_lim > 212326.50
+Loan B: low risk (repaid),Logistic Regression,total_bal_ex_mort,114129.0,0.11984535796013863,0.01648194823652015,total_bal_ex_mort > 55861.00
+Loan B: low risk (repaid),Logistic Regression,total_bc_limit,45900.0,-0.16326446374069786,-0.022756302314373825,total_bc_limit > 25500.00
+Loan B: low risk (repaid),Logistic Regression,total_il_high_credit_limit,107135.0,-0.19809942008600964,-0.019901555587880045,total_il_high_credit_limit > 48007.25
+Loan B: low risk (repaid),Logistic Regression,credit_history_months,259.0,0.06501118170229092,0.019948913454295992,credit_history_months > 241.00
+Loan B: low risk (repaid),Logistic Regression,fico_avg,707.0,-0.036169818129391816,-0.003960524645446399,692.00 < fico_avg <= 712.00
+Loan B: low risk (repaid),Logistic Regression,int_rate_spread,-0.137177934746048,0.007651420961919001,-0.0001293432620182354,-0.15 < int_rate_spread <= -0.00
+Loan B: low risk (repaid),Logistic Regression,zip_code_te,0.14197487745098036,-0.006147615899583173,-0.0015656843787483677,0.13 < zip_code_te <= 0.15
+Loan B: low risk (repaid),Logistic Regression,addr_state_te,0.15195572711775504,0.02395302678939001,0.0012552898818326032,0.15 < addr_state_te <= 0.16
+Loan B: low risk (repaid),Logistic Regression,home_ownership_MORTGAGE,1.0,-0.04484181734929291,-0.011986633032617676,home_ownership_MORTGAGE=1
+Loan B: low risk (repaid),Logistic Regression,home_ownership_OTHER,0.0,1.3076165935957449e-20,0.0,home_ownership_OTHER=0
+Loan B: low risk (repaid),Logistic Regression,home_ownership_OWN,0.0,0.002526640270798443,0.0013771079493291552,home_ownership_OWN=0
+Loan B: low risk (repaid),Logistic Regression,home_ownership_RENT,0.0,-0.036157883025166086,-0.01125875851722043,home_ownership_RENT=0
+Loan B: low risk (repaid),Logistic Regression,purpose_OTHER,0.0,-0.0007574186966422446,-0.013017217791507968,purpose_OTHER=0
+Loan B: low risk (repaid),Logistic Regression,purpose_car,0.0,-1.4988757612974803e-19,0.0024542788010785267,purpose_car=0
+Loan B: low risk (repaid),Logistic Regression,purpose_credit_card,1.0,-0.05850550177606481,-0.011624470780354213,purpose_credit_card=1
+Loan B: low risk (repaid),Logistic Regression,purpose_debt_consolidation,0.0,-0.008478415824768866,-0.0025037213901248543,purpose_debt_consolidation=0
+Loan B: low risk (repaid),Logistic Regression,purpose_home_improvement,0.0,0.0005459589904853186,0.0024648394179855866,purpose_home_improvement=0
+Loan B: low risk (repaid),Logistic Regression,purpose_major_purchase,0.0,-0.0021348521078925578,-0.009410716601061875,purpose_major_purchase=0
+Loan B: low risk (repaid),Logistic Regression,purpose_medical,0.0,-0.004069964069410421,-0.019293979377517482,purpose_medical=0
+Loan B: low risk (repaid),Logistic Regression,purpose_other,0.0,-0.0010090517929511472,-0.006198562571562822,purpose_other=0
+Loan B: low risk (repaid),Logistic Regression,purpose_small_business,0.0,-0.009660407734233831,-0.04837321062687054,purpose_small_business=0
+Loan B: low risk (repaid),Logistic Regression,verification_status_Not Verified,0.0,0.010958896719604445,0.00928840244655391,verification_status_Not Verified=0
+Loan B: low risk (repaid),Logistic Regression,verification_status_Source Verified,0.0,-0.020307568092555562,-0.0066748602408432,verification_status_Source Verified=0
+Loan B: low risk (repaid),Logistic Regression,verification_status_Verified,1.0,-0.00979295130101236,-0.00215129910168976,verification_status_Verified=1
+Loan B: low risk (repaid),Logistic Regression,initial_list_status_f,0.0,0.005757273804055365,-0.002884465684057122,initial_list_status_f=0
+Loan B: low risk (repaid),Logistic Regression,emp_length_missing,0.0,-0.035384789022631424,-0.04969140525853981,emp_length_missing=0
+Loan B: low risk (repaid),Logistic Regression,mths_since_last_record_missing,1.0,-0.01619707719667375,-0.018184532775634074,mths_since_last_record_missing=1
+Loan B: low risk (repaid),Logistic Regression,mths_since_last_major_derog_missing,1.0,-0.008823159022251566,-0.003924642514104865,mths_since_last_major_derog_missing=1
+Loan B: low risk (repaid),Logistic Regression,tot_coll_amt_missing,0.0,0.01427362024602161,0.009849817619893071,tot_coll_amt_missing=0
+Loan B: low risk (repaid),Logistic Regression,acc_open_past_24mths_missing,0.0,-0.010496037172945217,-0.011570083234505724,acc_open_past_24mths_missing=0
+Loan B: low risk (repaid),Logistic Regression,mo_sin_old_il_acct_missing,0.0,-0.010706570510909102,-0.015349464261240673,mo_sin_old_il_acct_missing=0
+Loan B: low risk (repaid),Logistic Regression,mths_since_recent_inq_missing,0.0,0.01895077252441495,0.018690180075138008,mths_since_recent_inq_missing=0
+Loan B: low risk (repaid),Logistic Regression,num_tl_120dpd_2m_missing,0.0,-0.014948156175720213,-0.015927986550713497,num_tl_120dpd_2m_missing=0
+Loan B: low risk (repaid),Logistic Regression,installment_to_income,0.047729433962264145,-0.087404242122358,-0.008701431740304189,0.05 < installment_to_income <= 0.07
+Loan B: low risk (repaid),Logistic Regression,revol_bal_to_income,0.14947169811320754,-0.0037245984842233125,0.00028974476458278276,0.10 < revol_bal_to_income <= 0.19
+Loan B: low risk (repaid),Logistic Regression,tot_cur_bal_to_income,2.2710424528301885,0.03404747172755082,0.0029198386781211414,1.15 < tot_cur_bal_to_income <= 2.57
+Loan B: low risk (repaid),Logistic Regression,open_acc_ratio,0.47058823529411764,0.00014135258772632653,0.0021553930427367137,0.37 < open_acc_ratio <= 0.48
+Loan B: low risk (repaid),SVM,term,36.0,-0.006820219722533339,-0.06770642272354918,term=36
+Loan B: low risk (repaid),SVM,int_rate,5.32,-0.045112905969375526,-0.047932894233439514,int_rate <= 9.17
+Loan B: low risk (repaid),SVM,installment,843.22,0.0,0.004142774687178157,installment > 563.17
+Loan B: low risk (repaid),SVM,emp_length,10.0,0.0,-0.002490354150983122,6.00 < emp_length <= 10.00
+Loan B: low risk (repaid),SVM,annual_inc,212000.0,0.0,0.006588499127247206,annual_inc > 87101.25
+Loan B: low risk (repaid),SVM,dti,15.41,0.0,-0.009764815615111956,11.60 < dti <= 17.21
+Loan B: low risk (repaid),SVM,delinq_2yrs,0.0,0.0,-0.014769088767218283,delinq_2yrs <= 0.00
+Loan B: low risk (repaid),SVM,inq_last_6mths,0.0,0.0,-0.008199225903752688,inq_last_6mths <= 0.00
+Loan B: low risk (repaid),SVM,mths_since_last_delinq,156.0,0.0,0.0007085580158115877,32.00 < mths_since_last_delinq <= 156.00
+Loan B: low risk (repaid),SVM,mths_since_last_record,129.0,0.0,0.0,mths_since_last_record <= 129.00
+Loan B: low risk (repaid),SVM,pub_rec,0.0,0.0,0.0011304829973418692,pub_rec <= 0.00
+Loan B: low risk (repaid),SVM,revol_bal,31688.0,-0.004619236420795833,-0.008192017035779164,revol_bal > 19393.25
+Loan B: low risk (repaid),SVM,revol_util,61.6,0.0,-0.001916674689227026,55.10 < revol_util <= 72.70
+Loan B: low risk (repaid),SVM,total_acc,34.0,-0.002999324336045356,-0.014496466489851636,total_acc > 31.00
+Loan B: low risk (repaid),SVM,collections_12_mths_ex_med,0.0,0.0,-0.02535665021948874,collections_12_mths_ex_med <= 0.00
+Loan B: low risk (repaid),SVM,tot_coll_amt,0.0,0.0,-0.00457035132191531,tot_coll_amt <= 0.00
+Loan B: low risk (repaid),SVM,total_rev_hi_lim,51400.0,0.0,-0.007403025832762993,total_rev_hi_lim > 36300.00
+Loan B: low risk (repaid),SVM,acc_open_past_24mths,5.0,0.0,0.007214027642803104,4.00 < acc_open_past_24mths <= 6.00
+Loan B: low risk (repaid),SVM,avg_cur_bal,32097.0,0.0,-0.008087285038748853,avg_cur_bal > 16169.50
+Loan B: low risk (repaid),SVM,bc_open_to_buy,15749.0,0.0,0.0016682670686638103,bc_open_to_buy > 9421.00
+Loan B: low risk (repaid),SVM,bc_util,65.7,0.0,-0.00011654726548131939,45.20 < bc_util <= 67.20
+Loan B: low risk (repaid),SVM,mo_sin_old_il_acct,134.0,0.0,-0.001261884400407526,128.00 < mo_sin_old_il_acct <= 148.00
+Loan B: low risk (repaid),SVM,mo_sin_old_rev_tl_op,258.0,-0.0037614724104220194,-0.018532664485697382,mo_sin_old_rev_tl_op > 222.00
+Loan B: low risk (repaid),SVM,mo_sin_rcnt_rev_tl_op,6.0,0.0,-0.0021721357607122358,4.00 < mo_sin_rcnt_rev_tl_op <= 8.00
+Loan B: low risk (repaid),SVM,mo_sin_rcnt_tl,6.0,0.0,0.0016370101036959663,3.00 < mo_sin_rcnt_tl <= 6.00
+Loan B: low risk (repaid),SVM,mort_acc,3.0,0.0,-0.0011557816293853562,1.00 < mort_acc <= 3.00
+Loan B: low risk (repaid),SVM,mths_since_recent_bc,6.0,0.0,0.00692693859162505,mths_since_recent_bc <= 6.00
+Loan B: low risk (repaid),SVM,mths_since_recent_bc_dlq,152.0,0.0,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan B: low risk (repaid),SVM,mths_since_recent_inq,12.0,0.0,-0.008156936862910523,mths_since_recent_inq > 9.00
+Loan B: low risk (repaid),SVM,mths_since_recent_revol_delinq,156.0,0.0,0.002894604389647716,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan B: low risk (repaid),SVM,num_accts_ever_120_pd,0.0,0.0,0.0016537060082647726,num_accts_ever_120_pd <= 0.00
+Loan B: low risk (repaid),SVM,num_actv_bc_tl,5.0,0.0,0.001529425170548376,3.00 < num_actv_bc_tl <= 5.00
+Loan B: low risk (repaid),SVM,num_actv_rev_tl,7.0,0.0,-0.0007074455510531613,5.00 < num_actv_rev_tl <= 7.00
+Loan B: low risk (repaid),SVM,num_bc_sats,6.0,-0.003529688784353731,-0.003376285741694687,4.00 < num_bc_sats <= 6.00
+Loan B: low risk (repaid),SVM,num_bc_tl,15.0,0.0,0.01676643420547923,num_bc_tl > 10.00
+Loan B: low risk (repaid),SVM,num_il_tl,11.0,0.0,-0.0035961981107774463,num_il_tl > 10.00
+Loan B: low risk (repaid),SVM,num_op_rev_tl,9.0,0.0,-0.0012187627284071078,7.00 < num_op_rev_tl <= 10.00
+Loan B: low risk (repaid),SVM,num_rev_accts,20.0,0.0,-0.009011566871276615,num_rev_accts > 18.00
+Loan B: low risk (repaid),SVM,num_sats,16.0,0.0,-0.0029159569721291948,num_sats > 14.00
+Loan B: low risk (repaid),SVM,num_tl_120dpd_2m,0.0,0.0,-0.07121155304534448,num_tl_120dpd_2m <= 0.00
+Loan B: low risk (repaid),SVM,num_tl_30dpd,0.0,0.0,-0.0006050736732050369,num_tl_30dpd <= 0.00
+Loan B: low risk (repaid),SVM,num_tl_90g_dpd_24m,0.0,0.0,0.007885622774031863,num_tl_90g_dpd_24m <= 0.00
+Loan B: low risk (repaid),SVM,num_tl_op_past_12m,4.0,0.0,0.014793066514671488,num_tl_op_past_12m > 3.00
+Loan B: low risk (repaid),SVM,pct_tl_nvr_dlq,100.0,0.0,0.004340316589764255,98.00 < pct_tl_nvr_dlq <= 100.00
+Loan B: low risk (repaid),SVM,percent_bc_gt_75,33.3,0.0,-0.00533725678036055,22.20 < percent_bc_gt_75 <= 50.00
+Loan B: low risk (repaid),SVM,pub_rec_bankruptcies,0.0,0.0,-0.00010851498489568851,pub_rec_bankruptcies <= 0.00
+Loan B: low risk (repaid),SVM,tax_liens,0.0,0.0,-0.002384311440498974,tax_liens <= 0.00
+Loan B: low risk (repaid),SVM,tot_hi_cred_lim,536035.0,-0.009983575346082883,-0.01254713414493925,tot_hi_cred_lim > 212326.50
+Loan B: low risk (repaid),SVM,total_bal_ex_mort,114129.0,0.0,0.0036553869007460564,total_bal_ex_mort > 55861.00
+Loan B: low risk (repaid),SVM,total_bc_limit,45900.0,-0.007978960170228552,-0.014842475446766668,total_bc_limit > 25500.00
+Loan B: low risk (repaid),SVM,total_il_high_credit_limit,107135.0,-0.007629028476078363,-0.010875237255617143,total_il_high_credit_limit > 48007.25
+Loan B: low risk (repaid),SVM,credit_history_months,259.0,0.0,0.013838598942077071,credit_history_months > 241.00
+Loan B: low risk (repaid),SVM,fico_avg,707.0,0.0,-0.002683119352748361,692.00 < fico_avg <= 712.00
+Loan B: low risk (repaid),SVM,int_rate_spread,-0.137177934746048,0.0,0.0001809734251061498,-0.15 < int_rate_spread <= -0.00
+Loan B: low risk (repaid),SVM,zip_code_te,0.14197487745098036,0.0,-0.0015599632550271011,0.13 < zip_code_te <= 0.15
+Loan B: low risk (repaid),SVM,addr_state_te,0.15195572711775504,0.0,0.001088257999205697,0.15 < addr_state_te <= 0.16
+Loan B: low risk (repaid),SVM,home_ownership_MORTGAGE,1.0,0.0,-0.011616339788537409,home_ownership_MORTGAGE=1
+Loan B: low risk (repaid),SVM,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan B: low risk (repaid),SVM,home_ownership_OWN,0.0,0.0,0.002445137954672297,home_ownership_OWN=0
+Loan B: low risk (repaid),SVM,home_ownership_RENT,0.0,0.0,-0.01100099716716293,home_ownership_RENT=0
+Loan B: low risk (repaid),SVM,purpose_OTHER,0.0,0.0,-0.011802381925213613,purpose_OTHER=0
+Loan B: low risk (repaid),SVM,purpose_car,0.0,0.0,0.002411704112690556,purpose_car=0
+Loan B: low risk (repaid),SVM,purpose_credit_card,1.0,0.0,-0.009363966032662135,purpose_credit_card=1
+Loan B: low risk (repaid),SVM,purpose_debt_consolidation,0.0,0.0,-0.0020197624205064856,purpose_debt_consolidation=0
+Loan B: low risk (repaid),SVM,purpose_home_improvement,0.0,0.0,0.0024697715351017953,purpose_home_improvement=0
+Loan B: low risk (repaid),SVM,purpose_major_purchase,0.0,0.0,-0.006740354743074902,purpose_major_purchase=0
+Loan B: low risk (repaid),SVM,purpose_medical,0.0,0.0,-0.01723817993620831,purpose_medical=0
+Loan B: low risk (repaid),SVM,purpose_other,0.0,0.0,-0.003326180498058499,purpose_other=0
+Loan B: low risk (repaid),SVM,purpose_small_business,0.0,0.0,-0.061401811370910234,purpose_small_business=0
+Loan B: low risk (repaid),SVM,verification_status_Not Verified,0.0,0.0,0.007420095020624561,verification_status_Not Verified=0
+Loan B: low risk (repaid),SVM,verification_status_Source Verified,0.0,0.0,-0.005956174860008381,verification_status_Source Verified=0
+Loan B: low risk (repaid),SVM,verification_status_Verified,1.0,0.0,-0.0011600609071150212,verification_status_Verified=1
+Loan B: low risk (repaid),SVM,initial_list_status_f,0.0,0.0,-0.0011358145269046672,initial_list_status_f=0
+Loan B: low risk (repaid),SVM,emp_length_missing,0.0,0.0,-0.054135308387818576,emp_length_missing=0
+Loan B: low risk (repaid),SVM,mths_since_last_record_missing,1.0,0.0,-0.009089922475186423,mths_since_last_record_missing=1
+Loan B: low risk (repaid),SVM,mths_since_last_major_derog_missing,1.0,0.0,-0.005072783714185768,mths_since_last_major_derog_missing=1
+Loan B: low risk (repaid),SVM,tot_coll_amt_missing,0.0,0.0,0.004493190011312297,tot_coll_amt_missing=0
+Loan B: low risk (repaid),SVM,acc_open_past_24mths_missing,0.0,0.0,-0.001138885290467876,acc_open_past_24mths_missing=0
+Loan B: low risk (repaid),SVM,mo_sin_old_il_acct_missing,0.0,0.0,-0.009572787336097356,mo_sin_old_il_acct_missing=0
+Loan B: low risk (repaid),SVM,mths_since_recent_inq_missing,0.0,0.0,0.011462930524511264,mths_since_recent_inq_missing=0
+Loan B: low risk (repaid),SVM,num_tl_120dpd_2m_missing,0.0,0.0,-0.010043589088508212,num_tl_120dpd_2m_missing=0
+Loan B: low risk (repaid),SVM,installment_to_income,0.047729433962264145,-0.007307868773303494,-0.009453687327091495,0.05 < installment_to_income <= 0.07
+Loan B: low risk (repaid),SVM,revol_bal_to_income,0.14947169811320754,0.0,0.0005662275020492067,0.10 < revol_bal_to_income <= 0.19
+Loan B: low risk (repaid),SVM,tot_cur_bal_to_income,2.2710424528301885,0.0,0.0025801790145239,1.15 < tot_cur_bal_to_income <= 2.57
+Loan B: low risk (repaid),SVM,open_acc_ratio,0.47058823529411764,0.0,0.0016657335429593675,0.37 < open_acc_ratio <= 0.48
+Loan B: low risk (repaid),Random Forest,term,36.0,-0.003161994211936915,-0.036645453102185914,term=36
+Loan B: low risk (repaid),Random Forest,int_rate,5.32,-0.031237740223279336,-0.04196812100300705,int_rate <= 9.17
+Loan B: low risk (repaid),Random Forest,installment,843.22,0.0025602319847789936,0.0056822333130981326,installment > 563.17
+Loan B: low risk (repaid),Random Forest,emp_length,10.0,-0.00037458749365969874,-0.00021454150448100575,6.00 < emp_length <= 10.00
+Loan B: low risk (repaid),Random Forest,annual_inc,212000.0,-0.007354798522669207,-0.009297198883915551,annual_inc > 87101.25
+Loan B: low risk (repaid),Random Forest,dti,15.41,-0.004368533983386661,-0.008059560215098146,11.60 < dti <= 17.21
+Loan B: low risk (repaid),Random Forest,delinq_2yrs,0.0,-0.00025073888432756633,-0.000889338449800699,delinq_2yrs <= 0.00
+Loan B: low risk (repaid),Random Forest,inq_last_6mths,0.0,-0.0016139428678415316,-0.004662105916117602,inq_last_6mths <= 0.00
+Loan B: low risk (repaid),Random Forest,mths_since_last_delinq,156.0,-0.0006314275259327049,-0.0019358471520066285,32.00 < mths_since_last_delinq <= 156.00
+Loan B: low risk (repaid),Random Forest,mths_since_last_record,129.0,-8.476027155957083e-05,0.0,mths_since_last_record <= 129.00
+Loan B: low risk (repaid),Random Forest,pub_rec,0.0,-7.954830544320299e-05,0.00042179496034934537,pub_rec <= 0.00
+Loan B: low risk (repaid),Random Forest,revol_bal,31688.0,-0.001056608169636932,0.00108881115636584,revol_bal > 19393.25
+Loan B: low risk (repaid),Random Forest,revol_util,61.6,0.0004500849429727444,-0.0022671405981105107,55.10 < revol_util <= 72.70
+Loan B: low risk (repaid),Random Forest,total_acc,34.0,-0.0006990520150261149,-0.0010610685473784731,total_acc > 31.00
+Loan B: low risk (repaid),Random Forest,collections_12_mths_ex_med,0.0,-1.27596760680674e-05,0.0035762159058308394,collections_12_mths_ex_med <= 0.00
+Loan B: low risk (repaid),Random Forest,tot_coll_amt,0.0,-0.0002968690439859276,-0.004352742100678567,tot_coll_amt <= 0.00
+Loan B: low risk (repaid),Random Forest,total_rev_hi_lim,51400.0,-0.003929859612606214,-0.00570699126693953,total_rev_hi_lim > 36300.00
+Loan B: low risk (repaid),Random Forest,acc_open_past_24mths,5.0,0.0028417523430386794,0.008339837875179033,4.00 < acc_open_past_24mths <= 6.00
+Loan B: low risk (repaid),Random Forest,avg_cur_bal,32097.0,-0.008754400755291339,-0.010685066423902611,avg_cur_bal > 16169.50
+Loan B: low risk (repaid),Random Forest,bc_open_to_buy,15749.0,-0.008221307142816183,-0.0081969605569945,bc_open_to_buy > 9421.00
+Loan B: low risk (repaid),Random Forest,bc_util,65.7,-0.001014170487480597,-0.004391686769165901,45.20 < bc_util <= 67.20
+Loan B: low risk (repaid),Random Forest,mo_sin_old_il_acct,134.0,-0.0013432147915548058,-0.0030178122174827275,128.00 < mo_sin_old_il_acct <= 148.00
+Loan B: low risk (repaid),Random Forest,mo_sin_old_rev_tl_op,258.0,-0.0030007714215286208,-0.0034453047636239464,mo_sin_old_rev_tl_op > 222.00
+Loan B: low risk (repaid),Random Forest,mo_sin_rcnt_rev_tl_op,6.0,0.00023820300072118647,-0.0007935168897515971,4.00 < mo_sin_rcnt_rev_tl_op <= 8.00
+Loan B: low risk (repaid),Random Forest,mo_sin_rcnt_tl,6.0,-9.058115072470281e-05,0.0022206727397447766,3.00 < mo_sin_rcnt_tl <= 6.00
+Loan B: low risk (repaid),Random Forest,mort_acc,3.0,-0.0021328810099165594,-0.0004932802617717744,1.00 < mort_acc <= 3.00
+Loan B: low risk (repaid),Random Forest,mths_since_recent_bc,6.0,0.0018797836658819317,0.007908896574155373,mths_since_recent_bc <= 6.00
+Loan B: low risk (repaid),Random Forest,mths_since_recent_bc_dlq,152.0,-0.00039082976331709143,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan B: low risk (repaid),Random Forest,mths_since_recent_inq,12.0,-0.0009604525605528995,-0.003891991948493063,mths_since_recent_inq > 9.00
+Loan B: low risk (repaid),Random Forest,mths_since_recent_revol_delinq,156.0,-0.00022024939546481652,-0.0008949629542644455,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan B: low risk (repaid),Random Forest,num_accts_ever_120_pd,0.0,-0.00013902934732964512,-0.00012193480944109095,num_accts_ever_120_pd <= 0.00
+Loan B: low risk (repaid),Random Forest,num_actv_bc_tl,5.0,0.0005043572163519542,-0.0007480967126404333,3.00 < num_actv_bc_tl <= 5.00
+Loan B: low risk (repaid),Random Forest,num_actv_rev_tl,7.0,0.00027910362511869346,-0.0007960262581414344,5.00 < num_actv_rev_tl <= 7.00
+Loan B: low risk (repaid),Random Forest,num_bc_sats,6.0,0.0003959676985189682,-0.0005452717845926379,4.00 < num_bc_sats <= 6.00
+Loan B: low risk (repaid),Random Forest,num_bc_tl,15.0,0.0013645004764344627,0.004266500870128595,num_bc_tl > 10.00
+Loan B: low risk (repaid),Random Forest,num_il_tl,11.0,-0.00039723105674259533,-0.0007320188114834984,num_il_tl > 10.00
+Loan B: low risk (repaid),Random Forest,num_op_rev_tl,9.0,-0.00013127775505496285,-0.0006332278855824415,7.00 < num_op_rev_tl <= 10.00
+Loan B: low risk (repaid),Random Forest,num_rev_accts,20.0,-0.00036642952492404855,0.001301519237799351,num_rev_accts > 18.00
+Loan B: low risk (repaid),Random Forest,num_sats,16.0,0.0003216997737554136,-1.2689955101414373e-05,num_sats > 14.00
+Loan B: low risk (repaid),Random Forest,num_tl_120dpd_2m,0.0,0.0,0.002902637873006683,num_tl_120dpd_2m <= 0.00
+Loan B: low risk (repaid),Random Forest,num_tl_30dpd,0.0,-2.101606939098982e-06,-0.0008978463083760829,num_tl_30dpd <= 0.00
+Loan B: low risk (repaid),Random Forest,num_tl_90g_dpd_24m,0.0,-5.059255742942263e-05,-0.00023656377207837732,num_tl_90g_dpd_24m <= 0.00
+Loan B: low risk (repaid),Random Forest,num_tl_op_past_12m,4.0,0.005196430964974725,0.010517798190785837,num_tl_op_past_12m > 3.00
+Loan B: low risk (repaid),Random Forest,pct_tl_nvr_dlq,100.0,-0.00041361027434339676,-0.0015223856225571656,98.00 < pct_tl_nvr_dlq <= 100.00
+Loan B: low risk (repaid),Random Forest,percent_bc_gt_75,33.3,-0.0015900906398487727,-0.0034132201602224913,22.20 < percent_bc_gt_75 <= 50.00
+Loan B: low risk (repaid),Random Forest,pub_rec_bankruptcies,0.0,-5.828935155614647e-05,-0.0005726341596231214,pub_rec_bankruptcies <= 0.00
+Loan B: low risk (repaid),Random Forest,tax_liens,0.0,-2.8162384333018477e-05,0.001973338692118205,tax_liens <= 0.00
+Loan B: low risk (repaid),Random Forest,tot_hi_cred_lim,536035.0,-0.008363034110783431,-0.009315447606115813,tot_hi_cred_lim > 212326.50
+Loan B: low risk (repaid),Random Forest,total_bal_ex_mort,114129.0,0.00020638285798850377,0.0006658760279320251,total_bal_ex_mort > 55861.00
+Loan B: low risk (repaid),Random Forest,total_bc_limit,45900.0,-0.006981426654162662,-0.005770854580082832,total_bc_limit > 25500.00
+Loan B: low risk (repaid),Random Forest,total_il_high_credit_limit,107135.0,0.000497105897263974,0.0016915232312529557,total_il_high_credit_limit > 48007.25
+Loan B: low risk (repaid),Random Forest,credit_history_months,259.0,-0.0019801140946362193,-0.0020008572662193742,credit_history_months > 241.00
+Loan B: low risk (repaid),Random Forest,fico_avg,707.0,-0.009383126336433813,-0.005688187595283477,692.00 < fico_avg <= 712.00
+Loan B: low risk (repaid),Random Forest,int_rate_spread,-0.137177934746048,-0.0009079903322084912,-0.002369633047217253,-0.15 < int_rate_spread <= -0.00
+Loan B: low risk (repaid),Random Forest,zip_code_te,0.14197487745098036,-0.0009759413301369103,-0.001689863735694,0.13 < zip_code_te <= 0.15
+Loan B: low risk (repaid),Random Forest,addr_state_te,0.15195572711775504,0.00023193003761343248,0.00033586280935754727,0.15 < addr_state_te <= 0.16
+Loan B: low risk (repaid),Random Forest,home_ownership_MORTGAGE,1.0,-0.0025138126048947326,-0.004267776885830292,home_ownership_MORTGAGE=1
+Loan B: low risk (repaid),Random Forest,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan B: low risk (repaid),Random Forest,home_ownership_OWN,0.0,-0.00010256995813566044,-0.0012363312921004363,home_ownership_OWN=0
+Loan B: low risk (repaid),Random Forest,home_ownership_RENT,0.0,-0.001422759635482815,-0.0028606177918370722,home_ownership_RENT=0
+Loan B: low risk (repaid),Random Forest,purpose_OTHER,0.0,-1.9554300398046674e-05,-0.004912814476917775,purpose_OTHER=0
+Loan B: low risk (repaid),Random Forest,purpose_car,0.0,-3.1944069736065964e-06,-0.002535434931926717,purpose_car=0
+Loan B: low risk (repaid),Random Forest,purpose_credit_card,1.0,-0.0003191849231290343,-0.0022980558108303155,purpose_credit_card=1
+Loan B: low risk (repaid),Random Forest,purpose_debt_consolidation,0.0,-0.00020319718908539888,8.870335815072016e-05,purpose_debt_consolidation=0
+Loan B: low risk (repaid),Random Forest,purpose_home_improvement,0.0,-2.886878651946054e-07,0.00019032253532075678,purpose_home_improvement=0
+Loan B: low risk (repaid),Random Forest,purpose_major_purchase,0.0,-2.5825558853510448e-06,-7.387335924942614e-05,purpose_major_purchase=0
+Loan B: low risk (repaid),Random Forest,purpose_medical,0.0,-4.318941438919525e-06,-0.001334798168009293,purpose_medical=0
+Loan B: low risk (repaid),Random Forest,purpose_other,0.0,-3.500848975509602e-05,-0.0022050343378519025,purpose_other=0
+Loan B: low risk (repaid),Random Forest,purpose_small_business,0.0,-0.00011777446747368609,-0.0026138000359037395,purpose_small_business=0
+Loan B: low risk (repaid),Random Forest,verification_status_Not Verified,0.0,0.0006248661455980559,0.005282389496093772,verification_status_Not Verified=0
+Loan B: low risk (repaid),Random Forest,verification_status_Source Verified,0.0,-0.0001419499735167765,-0.0005674378684556295,verification_status_Source Verified=0
+Loan B: low risk (repaid),Random Forest,verification_status_Verified,1.0,0.0016970716666782583,0.0013922823273399912,verification_status_Verified=1
+Loan B: low risk (repaid),Random Forest,initial_list_status_f,0.0,-0.00012889265240417525,-0.0020785889883749224,initial_list_status_f=0
+Loan B: low risk (repaid),Random Forest,emp_length_missing,0.0,-0.00030070594842494645,-0.009577770741486248,emp_length_missing=0
+Loan B: low risk (repaid),Random Forest,mths_since_last_record_missing,1.0,-8.839132634614953e-05,0.0005641093650409173,mths_since_last_record_missing=1
+Loan B: low risk (repaid),Random Forest,mths_since_last_major_derog_missing,1.0,-0.0002446564218497207,-0.00028121639201333476,mths_since_last_major_derog_missing=1
+Loan B: low risk (repaid),Random Forest,tot_coll_amt_missing,0.0,-3.2998770137907695e-05,-0.002554153614445234,tot_coll_amt_missing=0
+Loan B: low risk (repaid),Random Forest,acc_open_past_24mths_missing,0.0,-1.5170819571064198e-05,0.002818749605745654,acc_open_past_24mths_missing=0
+Loan B: low risk (repaid),Random Forest,mo_sin_old_il_acct_missing,0.0,-7.724279331805166e-05,-0.00545809163425722,mo_sin_old_il_acct_missing=0
+Loan B: low risk (repaid),Random Forest,mths_since_recent_inq_missing,0.0,9.306580670978496e-05,0.0035765415749153115,mths_since_recent_inq_missing=0
+Loan B: low risk (repaid),Random Forest,num_tl_120dpd_2m_missing,0.0,-0.0001478705621216626,0.0009332542252843243,num_tl_120dpd_2m_missing=0
+Loan B: low risk (repaid),Random Forest,installment_to_income,0.047729433962264145,-0.008086194135396307,-0.010213025578771186,0.05 < installment_to_income <= 0.07
+Loan B: low risk (repaid),Random Forest,revol_bal_to_income,0.14947169811320754,-0.0015697548783829955,-0.004173178786645877,0.10 < revol_bal_to_income <= 0.19
+Loan B: low risk (repaid),Random Forest,tot_cur_bal_to_income,2.2710424528301885,-0.0010711123272051735,0.0016009972570297712,1.15 < tot_cur_bal_to_income <= 2.57
+Loan B: low risk (repaid),Random Forest,open_acc_ratio,0.47058823529411764,-0.0007537671494996395,-0.0008150338037672911,0.37 < open_acc_ratio <= 0.48
+Loan B: low risk (repaid),XGBoost,term,36.0,-0.004357039484215261,-0.04968415257206198,term=36
+Loan B: low risk (repaid),XGBoost,int_rate,5.32,-0.06018482286412186,-0.0715640027342456,int_rate <= 9.17
+Loan B: low risk (repaid),XGBoost,installment,843.22,0.005770938538446584,0.01276355257343255,installment > 563.17
+Loan B: low risk (repaid),XGBoost,emp_length,10.0,-0.001645563801311864,-0.004723603583633751,6.00 < emp_length <= 10.00
+Loan B: low risk (repaid),XGBoost,annual_inc,212000.0,-0.0022641397902607866,-0.007966864793702837,annual_inc > 87101.25
+Loan B: low risk (repaid),XGBoost,dti,15.41,-0.003481844194108471,-0.0061589649736852915,11.60 < dti <= 17.21
+Loan B: low risk (repaid),XGBoost,delinq_2yrs,0.0,-0.0005149288775663628,-0.00200263150585893,delinq_2yrs <= 0.00
+Loan B: low risk (repaid),XGBoost,inq_last_6mths,0.0,-0.0009834659180296727,-0.004251656882521662,inq_last_6mths <= 0.00
+Loan B: low risk (repaid),XGBoost,mths_since_last_delinq,156.0,-0.0023329364148068914,-0.008541968327960775,32.00 < mths_since_last_delinq <= 156.00
+Loan B: low risk (repaid),XGBoost,mths_since_last_record,129.0,5.54857422260602e-05,0.0,mths_since_last_record <= 129.00
+Loan B: low risk (repaid),XGBoost,pub_rec,0.0,-2.7211439719796268e-05,0.0014360641161813832,pub_rec <= 0.00
+Loan B: low risk (repaid),XGBoost,revol_bal,31688.0,-0.00323931394223954,0.0015524340871854512,revol_bal > 19393.25
+Loan B: low risk (repaid),XGBoost,revol_util,61.6,0.0008058358592734797,0.0004273531602616153,55.10 < revol_util <= 72.70
+Loan B: low risk (repaid),XGBoost,total_acc,34.0,0.00024792304573249797,-0.0016900982118919021,total_acc > 31.00
+Loan B: low risk (repaid),XGBoost,collections_12_mths_ex_med,0.0,-2.8506044216755353e-05,-0.0032316681181024836,collections_12_mths_ex_med <= 0.00
+Loan B: low risk (repaid),XGBoost,tot_coll_amt,0.0,-0.00022041644019978743,-0.004021691488702069,tot_coll_amt <= 0.00
+Loan B: low risk (repaid),XGBoost,total_rev_hi_lim,51400.0,-0.00028200716785080674,-0.0037053747495728187,total_rev_hi_lim > 36300.00
+Loan B: low risk (repaid),XGBoost,acc_open_past_24mths,5.0,0.0029352751276803934,0.00935308268901351,4.00 < acc_open_past_24mths <= 6.00
+Loan B: low risk (repaid),XGBoost,avg_cur_bal,32097.0,-0.006200978658249933,-0.01636605507778692,avg_cur_bal > 16169.50
+Loan B: low risk (repaid),XGBoost,bc_open_to_buy,15749.0,-0.005659786166022213,-0.0050499925839056995,bc_open_to_buy > 9421.00
+Loan B: low risk (repaid),XGBoost,bc_util,65.7,-0.0028328834489055044,-0.007829576946631004,45.20 < bc_util <= 67.20
+Loan B: low risk (repaid),XGBoost,mo_sin_old_il_acct,134.0,-0.002482106259892967,-0.004610354844098183,128.00 < mo_sin_old_il_acct <= 148.00
+Loan B: low risk (repaid),XGBoost,mo_sin_old_rev_tl_op,258.0,-0.005626285189846748,-0.01238175917821683,mo_sin_old_rev_tl_op > 222.00
+Loan B: low risk (repaid),XGBoost,mo_sin_rcnt_rev_tl_op,6.0,-0.0025123438189272834,-0.006039634622811166,4.00 < mo_sin_rcnt_rev_tl_op <= 8.00
+Loan B: low risk (repaid),XGBoost,mo_sin_rcnt_tl,6.0,-0.0005191469359534754,0.0023628163904783287,3.00 < mo_sin_rcnt_tl <= 6.00
+Loan B: low risk (repaid),XGBoost,mort_acc,3.0,-0.00201408289596278,0.0003511007639447502,1.00 < mort_acc <= 3.00
+Loan B: low risk (repaid),XGBoost,mths_since_recent_bc,6.0,0.003786117183351764,0.01259179070440985,mths_since_recent_bc <= 6.00
+Loan B: low risk (repaid),XGBoost,mths_since_recent_bc_dlq,152.0,-0.0006971888077089858,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan B: low risk (repaid),XGBoost,mths_since_recent_inq,12.0,-0.0008963184635073329,-0.005746538668724354,mths_since_recent_inq > 9.00
+Loan B: low risk (repaid),XGBoost,mths_since_recent_revol_delinq,156.0,0.0005041000621561906,0.0015774492405703263,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan B: low risk (repaid),XGBoost,num_accts_ever_120_pd,0.0,-0.00012026871905726856,-0.001575997932844734,num_accts_ever_120_pd <= 0.00
+Loan B: low risk (repaid),XGBoost,num_actv_bc_tl,5.0,0.002313449985184842,-8.703225746303329e-05,3.00 < num_actv_bc_tl <= 5.00
+Loan B: low risk (repaid),XGBoost,num_actv_rev_tl,7.0,0.0020462849077322793,0.0009352198294305761,5.00 < num_actv_rev_tl <= 7.00
+Loan B: low risk (repaid),XGBoost,num_bc_sats,6.0,0.003387383518339301,-0.001467752706188648,4.00 < num_bc_sats <= 6.00
+Loan B: low risk (repaid),XGBoost,num_bc_tl,15.0,0.009572477284382675,0.016172486771180168,num_bc_tl > 10.00
+Loan B: low risk (repaid),XGBoost,num_il_tl,11.0,0.00010709690963761356,-0.00993077011199326,num_il_tl > 10.00
+Loan B: low risk (repaid),XGBoost,num_op_rev_tl,9.0,-0.0005341233331167744,-0.0012226247680820555,7.00 < num_op_rev_tl <= 10.00
+Loan B: low risk (repaid),XGBoost,num_rev_accts,20.0,-0.0015453516565687078,-0.007426905489510531,num_rev_accts > 18.00
+Loan B: low risk (repaid),XGBoost,num_sats,16.0,-0.002481978312915433,-0.005035055608483602,num_sats > 14.00
+Loan B: low risk (repaid),XGBoost,num_tl_120dpd_2m,0.0,0.0,0.008366479750778047,num_tl_120dpd_2m <= 0.00
+Loan B: low risk (repaid),XGBoost,num_tl_30dpd,0.0,0.0,0.0028844146377984335,num_tl_30dpd <= 0.00
+Loan B: low risk (repaid),XGBoost,num_tl_90g_dpd_24m,0.0,-6.3199141158288835e-06,0.002951231648730301,num_tl_90g_dpd_24m <= 0.00
+Loan B: low risk (repaid),XGBoost,num_tl_op_past_12m,4.0,0.0027834189062614562,0.007527353838765279,num_tl_op_past_12m > 3.00
+Loan B: low risk (repaid),XGBoost,pct_tl_nvr_dlq,100.0,0.0010646168506251623,0.005217783675611567,98.00 < pct_tl_nvr_dlq <= 100.00
+Loan B: low risk (repaid),XGBoost,percent_bc_gt_75,33.3,-0.0027348466182038,-0.0025223548832620556,22.20 < percent_bc_gt_75 <= 50.00
+Loan B: low risk (repaid),XGBoost,pub_rec_bankruptcies,0.0,-2.3550513566686112e-05,-0.0005644094123295758,pub_rec_bankruptcies <= 0.00
+Loan B: low risk (repaid),XGBoost,tax_liens,0.0,-8.581100005142732e-06,-0.0004646422456775266,tax_liens <= 0.00
+Loan B: low risk (repaid),XGBoost,tot_hi_cred_lim,536035.0,-0.006252274245314787,-0.008596195017090403,tot_hi_cred_lim > 212326.50
+Loan B: low risk (repaid),XGBoost,total_bal_ex_mort,114129.0,0.0011585733410415524,0.004973759038189736,total_bal_ex_mort > 55861.00
+Loan B: low risk (repaid),XGBoost,total_bc_limit,45900.0,-0.00859073523069191,-0.00955312942833157,total_bc_limit > 25500.00
+Loan B: low risk (repaid),XGBoost,total_il_high_credit_limit,107135.0,-0.0026873812400919016,-0.004495256455383993,total_il_high_credit_limit > 48007.25
+Loan B: low risk (repaid),XGBoost,credit_history_months,259.0,0.000498145157391216,0.0029821938631938282,credit_history_months > 241.00
+Loan B: low risk (repaid),XGBoost,fico_avg,707.0,-0.004796751029940278,-0.006543457459335765,692.00 < fico_avg <= 712.00
+Loan B: low risk (repaid),XGBoost,int_rate_spread,-0.137177934746048,0.0010542347477288955,0.004601351050342142,-0.15 < int_rate_spread <= -0.00
+Loan B: low risk (repaid),XGBoost,zip_code_te,0.14197487745098036,0.0001588859752272449,7.372689159630074e-05,0.13 < zip_code_te <= 0.15
+Loan B: low risk (repaid),XGBoost,addr_state_te,0.15195572711775504,0.002362572824802567,0.006962891290083373,0.15 < addr_state_te <= 0.16
+Loan B: low risk (repaid),XGBoost,home_ownership_MORTGAGE,1.0,-0.0028338588033992042,-0.008085415164076671,home_ownership_MORTGAGE=1
+Loan B: low risk (repaid),XGBoost,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan B: low risk (repaid),XGBoost,home_ownership_OWN,0.0,-8.190236011287946e-05,-0.000632206593188267,home_ownership_OWN=0
+Loan B: low risk (repaid),XGBoost,home_ownership_RENT,0.0,-0.0030334891937204927,-0.012033880913271594,home_ownership_RENT=0
+Loan B: low risk (repaid),XGBoost,purpose_OTHER,0.0,-2.2858214521501994e-06,-0.005159016603283053,purpose_OTHER=0
+Loan B: low risk (repaid),XGBoost,purpose_car,0.0,0.0,-0.0011131139536530391,purpose_car=0
+Loan B: low risk (repaid),XGBoost,purpose_credit_card,1.0,-0.0009867281537159476,-0.004316292478848394,purpose_credit_card=1
+Loan B: low risk (repaid),XGBoost,purpose_debt_consolidation,0.0,-0.0002950922902459017,-0.00045370872368331405,purpose_debt_consolidation=0
+Loan B: low risk (repaid),XGBoost,purpose_home_improvement,0.0,6.749191557532809e-05,0.001358395064443881,purpose_home_improvement=0
+Loan B: low risk (repaid),XGBoost,purpose_major_purchase,0.0,0.0,-0.0027803466552761133,purpose_major_purchase=0
+Loan B: low risk (repaid),XGBoost,purpose_medical,0.0,-0.00016594053021209753,-0.010538485944691237,purpose_medical=0
+Loan B: low risk (repaid),XGBoost,purpose_other,0.0,4.043972007539538e-06,-0.0019055497079090123,purpose_other=0
+Loan B: low risk (repaid),XGBoost,purpose_small_business,0.0,-0.0005199071929957445,-0.038585858301655215,purpose_small_business=0
+Loan B: low risk (repaid),XGBoost,verification_status_Not Verified,0.0,0.0006186358743970733,0.008208270516635318,verification_status_Not Verified=0
+Loan B: low risk (repaid),XGBoost,verification_status_Source Verified,0.0,-0.001122254174703053,-0.004139273947044061,verification_status_Source Verified=0
+Loan B: low risk (repaid),XGBoost,verification_status_Verified,1.0,-0.00034208568857275947,-0.0016937338618224905,verification_status_Verified=1
+Loan B: low risk (repaid),XGBoost,initial_list_status_f,0.0,-9.355556449200409e-05,-0.003238702719382492,initial_list_status_f=0
+Loan B: low risk (repaid),XGBoost,emp_length_missing,0.0,-0.002377334144892243,-0.03834954156167507,emp_length_missing=0
+Loan B: low risk (repaid),XGBoost,mths_since_last_record_missing,1.0,-4.951395470050785e-06,-0.0009161286915490231,mths_since_last_record_missing=1
+Loan B: low risk (repaid),XGBoost,mths_since_last_major_derog_missing,1.0,-5.2224407479418344e-05,0.0012325455534813,mths_since_last_major_derog_missing=1
+Loan B: low risk (repaid),XGBoost,tot_coll_amt_missing,0.0,1.9364490630733655e-05,-0.0041563380508845,tot_coll_amt_missing=0
+Loan B: low risk (repaid),XGBoost,acc_open_past_24mths_missing,0.0,-2.4858598556164138e-06,0.005294092393711148,acc_open_past_24mths_missing=0
+Loan B: low risk (repaid),XGBoost,mo_sin_old_il_acct_missing,0.0,-7.91438921789397e-06,-0.007124947058800543,mo_sin_old_il_acct_missing=0
+Loan B: low risk (repaid),XGBoost,mths_since_recent_inq_missing,0.0,0.0002489647537841001,0.008440187031578368,mths_since_recent_inq_missing=0
+Loan B: low risk (repaid),XGBoost,num_tl_120dpd_2m_missing,0.0,-4.74137106578077e-05,-0.0006565606203800706,num_tl_120dpd_2m_missing=0
+Loan B: low risk (repaid),XGBoost,installment_to_income,0.047729433962264145,-0.005812576444854664,-0.00815920355164771,0.05 < installment_to_income <= 0.07
+Loan B: low risk (repaid),XGBoost,revol_bal_to_income,0.14947169811320754,-0.002632583796768332,-0.0067308686216286905,0.10 < revol_bal_to_income <= 0.19
+Loan B: low risk (repaid),XGBoost,tot_cur_bal_to_income,2.2710424528301885,0.0005520070666258243,0.0022108698537214528,1.15 < tot_cur_bal_to_income <= 2.57
+Loan B: low risk (repaid),XGBoost,open_acc_ratio,0.47058823529411764,0.0002468097055970431,0.000784174048212899,0.37 < open_acc_ratio <= 0.48
+Loan C: borderline,Logistic Regression,term,36.0,-0.05736543517312297,-0.055751758248224384,term=36
+Loan C: borderline,Logistic Regression,int_rate,11.99,-0.055113639909966775,-0.01904320631557519,9.17 < int_rate <= 12.29
+Loan C: borderline,Logistic Regression,installment,464.94,0.0027620837872980807,-0.0006120556028810888,360.38 < installment <= 563.17
+Loan C: borderline,Logistic Regression,emp_length,10.0,-0.011914296835387058,-0.001927482153951424,6.00 < emp_length <= 10.00
+Loan C: borderline,Logistic Regression,annual_inc,57000.0,-0.019814005618449156,-0.004992902389771647,44000.00 < annual_inc <= 61201.50
+Loan C: borderline,Logistic Regression,dti,7.83,-0.17316955861500924,-0.02897347473843334,dti <= 11.60
+Loan C: borderline,Logistic Regression,delinq_2yrs,0.0,-0.043193920781682195,-0.01818769294935498,delinq_2yrs <= 0.00
+Loan C: borderline,Logistic Regression,inq_last_6mths,1.0,0.0030561164558747956,0.0022145997899609433,0.00 < inq_last_6mths <= 1.00
+Loan C: borderline,Logistic Regression,mths_since_last_delinq,156.0,-0.004007844117919271,0.0005633275696723573,32.00 < mths_since_last_delinq <= 156.00
+Loan C: borderline,Logistic Regression,mths_since_last_record,129.0,0.0173118190572029,0.0,mths_since_last_record <= 129.00
+Loan C: borderline,Logistic Regression,pub_rec,0.0,0.0012281265527414487,0.001953623579935749,pub_rec <= 0.00
+Loan C: borderline,Logistic Regression,revol_bal,11839.0,0.014478559993381308,-6.680287299490811e-05,11175.00 < revol_bal <= 19393.25
+Loan C: borderline,Logistic Regression,revol_util,73.1,0.005282861821595824,0.0013277093502142233,revol_util > 72.70
+Loan C: borderline,Logistic Regression,total_acc,24.0,0.011953231336675257,-0.002420952231340257,23.00 < total_acc <= 31.00
+Loan C: borderline,Logistic Regression,collections_12_mths_ex_med,0.0,-0.0021289895756016345,-0.018717244647487936,collections_12_mths_ex_med <= 0.00
+Loan C: borderline,Logistic Regression,tot_coll_amt,0.0,-0.0008753707918780697,-0.004237111384263404,tot_coll_amt <= 0.00
+Loan C: borderline,Logistic Regression,total_rev_hi_lim,16200.0,-0.0039695422197541805,-0.0010027791761942893,14300.00 < total_rev_hi_lim <= 22200.00
+Loan C: borderline,Logistic Regression,acc_open_past_24mths,7.0,0.15241890438870548,0.03789306854233379,acc_open_past_24mths > 6.00
+Loan C: borderline,Logistic Regression,avg_cur_bal,23085.0,-0.06222498933275382,-0.019113677230970398,avg_cur_bal > 16169.50
+Loan C: borderline,Logistic Regression,bc_open_to_buy,4361.0,-0.0005895534490930432,0.002958393262411222,3841.00 < bc_open_to_buy <= 9421.00
+Loan C: borderline,Logistic Regression,bc_util,73.1,-0.018914913403714376,-0.00569312412764873,67.20 < bc_util <= 85.30
+Loan C: borderline,Logistic Regression,mo_sin_old_il_acct,82.0,0.0017516468833885374,0.0009237904577126172,mo_sin_old_il_acct <= 104.00
+Loan C: borderline,Logistic Regression,mo_sin_old_rev_tl_op,154.0,0.03736723523632063,0.0048664739601446206,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan C: borderline,Logistic Regression,mo_sin_rcnt_rev_tl_op,9.0,-0.008246056939713732,0.0017418594680188736,8.00 < mo_sin_rcnt_rev_tl_op <= 15.00
+Loan C: borderline,Logistic Regression,mo_sin_rcnt_tl,3.0,0.016794963425119904,0.005466692441788416,mo_sin_rcnt_tl <= 3.00
+Loan C: borderline,Logistic Regression,mort_acc,1.0,0.011032732643759193,0.0022564931243308074,0.00 < mort_acc <= 1.00
+Loan C: borderline,Logistic Regression,mths_since_recent_bc,9.0,0.031243987556936772,0.005127444268375682,6.00 < mths_since_recent_bc <= 14.00
+Loan C: borderline,Logistic Regression,mths_since_recent_bc_dlq,152.0,-0.012459179098400231,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan C: borderline,Logistic Regression,mths_since_recent_inq,3.0,0.01952112107318602,0.004126155586402224,mths_since_recent_inq <= 3.00
+Loan C: borderline,Logistic Regression,mths_since_recent_revol_delinq,156.0,0.013677531038206686,0.0029251721341171837,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan C: borderline,Logistic Regression,num_accts_ever_120_pd,0.0,-0.0008113711739953332,0.0017798541550084503,num_accts_ever_120_pd <= 0.00
+Loan C: borderline,Logistic Regression,num_actv_bc_tl,4.0,0.013501641896586224,0.004439119925554805,3.00 < num_actv_bc_tl <= 5.00
+Loan C: borderline,Logistic Regression,num_actv_rev_tl,4.0,-0.011409386397114139,-0.004986125571074929,num_actv_rev_tl <= 4.00
+Loan C: borderline,Logistic Regression,num_bc_sats,4.0,0.0011432067384658635,0.000825874106170986,3.00 < num_bc_sats <= 4.00
+Loan C: borderline,Logistic Regression,num_bc_tl,12.0,0.06811253619072728,0.022800330360071536,num_bc_tl > 10.00
+Loan C: borderline,Logistic Regression,num_il_tl,6.0,0.0005581360660358477,-0.0005297375194302783,3.00 < num_il_tl <= 6.00
+Loan C: borderline,Logistic Regression,num_op_rev_tl,5.0,-0.004057935190403055,-0.0019747008774135483,num_op_rev_tl <= 5.00
+Loan C: borderline,Logistic Regression,num_rev_accts,17.0,-0.014842770736393729,0.000851086032191164,13.00 < num_rev_accts <= 18.00
+Loan C: borderline,Logistic Regression,num_sats,7.0,0.016042141855976546,0.005615927396096649,num_sats <= 8.00
+Loan C: borderline,Logistic Regression,num_tl_120dpd_2m,0.0,4.3890664949882787e-20,0.045114892979328663,num_tl_120dpd_2m <= 0.00
+Loan C: borderline,Logistic Regression,num_tl_30dpd,0.0,1.2391789030654026e-19,0.005991720148238926,num_tl_30dpd <= 0.00
+Loan C: borderline,Logistic Regression,num_tl_90g_dpd_24m,0.0,0.004916480676159015,0.006418236937708048,num_tl_90g_dpd_24m <= 0.00
+Loan C: borderline,Logistic Regression,num_tl_op_past_12m,3.0,0.0348454504910732,0.005755814277868566,2.00 < num_tl_op_past_12m <= 3.00
+Loan C: borderline,Logistic Regression,pct_tl_nvr_dlq,95.0,0.005670931343730208,0.003917188862904053,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan C: borderline,Logistic Regression,percent_bc_gt_75,50.0,-0.0036732074338875877,-0.00451191484416795,22.20 < percent_bc_gt_75 <= 50.00
+Loan C: borderline,Logistic Regression,pub_rec_bankruptcies,0.0,0.0006337076381792624,0.003765609129590292,pub_rec_bankruptcies <= 0.00
+Loan C: borderline,Logistic Regression,tax_liens,0.0,-0.00039179030831054906,-0.002177619576956404,tax_liens <= 0.00
+Loan C: borderline,Logistic Regression,tot_hi_cred_lim,148975.0,-0.0009375634728009012,0.0045825930949053295,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan C: borderline,Logistic Regression,total_bal_ex_mort,15914.0,-0.05098066749139865,-0.007355807426218751,total_bal_ex_mort <= 20419.50
+Loan C: borderline,Logistic Regression,total_bc_limit,16200.0,0.012882128108630781,-0.00019728140913599177,13800.00 < total_bc_limit <= 25500.00
+Loan C: borderline,Logistic Regression,total_il_high_credit_limit,4075.0,0.08628394339597335,0.013276011517765512,total_il_high_credit_limit <= 13937.75
+Loan C: borderline,Logistic Regression,credit_history_months,152.0,-0.035323398452694346,-0.006652982993797275,132.00 < credit_history_months <= 176.00
+Loan C: borderline,Logistic Regression,fico_avg,662.0,0.18378177860339626,0.02108018987632988,fico_avg <= 672.00
+Loan C: borderline,Logistic Regression,int_rate_spread,0.04567395626242643,-0.004628703521442353,-0.0005715528911409024,-0.00 < int_rate_spread <= 0.14
+Loan C: borderline,Logistic Regression,zip_code_te,0.13904396186440676,-0.010427805132078234,-0.0006770052504597168,0.13 < zip_code_te <= 0.15
+Loan C: borderline,Logistic Regression,addr_state_te,0.12836072850007804,-0.07637925594177049,-0.011344011125596139,addr_state_te <= 0.14
+Loan C: borderline,Logistic Regression,home_ownership_MORTGAGE,0.0,0.039765385196542775,0.012870926637232282,home_ownership_MORTGAGE=0
+Loan C: borderline,Logistic Regression,home_ownership_OTHER,0.0,1.3076165935957449e-20,0.0,home_ownership_OTHER=0
+Loan C: borderline,Logistic Regression,home_ownership_OWN,1.0,-0.015520790234904722,0.0041519718868549705,home_ownership_OWN=1
+Loan C: borderline,Logistic Regression,home_ownership_RENT,0.0,-0.036157883025166086,-0.011376823241973673,home_ownership_RENT=0
+Loan C: borderline,Logistic Regression,purpose_OTHER,0.0,-0.0007574186966422446,-0.0057359988583062975,purpose_OTHER=0
+Loan C: borderline,Logistic Regression,purpose_car,0.0,-1.4988757612974803e-19,0.007495132249364632,purpose_car=0
+Loan C: borderline,Logistic Regression,purpose_credit_card,0.0,0.017475669361681698,0.011391160751631687,purpose_credit_card=0
+Loan C: borderline,Logistic Regression,purpose_debt_consolidation,1.0,0.005891780488398703,0.003282193559977279,purpose_debt_consolidation=1
+Loan C: borderline,Logistic Regression,purpose_home_improvement,0.0,0.0005459589904853186,0.004777772746593025,purpose_home_improvement=0
+Loan C: borderline,Logistic Regression,purpose_major_purchase,0.0,-0.0021348521078925578,-0.008327596196041717,purpose_major_purchase=0
+Loan C: borderline,Logistic Regression,purpose_medical,0.0,-0.004069964069410421,-0.019188485340422078,purpose_medical=0
+Loan C: borderline,Logistic Regression,purpose_other,0.0,-0.0010090517929511472,-0.006639289598972234,purpose_other=0
+Loan C: borderline,Logistic Regression,purpose_small_business,0.0,-0.009660407734233831,-0.055107963971882355,purpose_small_business=0
+Loan C: borderline,Logistic Regression,verification_status_Not Verified,0.0,0.010958896719604445,0.0057291035772358365,verification_status_Not Verified=0
+Loan C: borderline,Logistic Regression,verification_status_Source Verified,1.0,0.03610234327565433,0.007217329636760755,verification_status_Source Verified=1
+Loan C: borderline,Logistic Regression,verification_status_Verified,0.0,0.006002131442555963,0.00336819501125272,verification_status_Verified=0
+Loan C: borderline,Logistic Regression,initial_list_status_f,0.0,0.005757273804055365,-0.0024045495272401896,initial_list_status_f=0
+Loan C: borderline,Logistic Regression,emp_length_missing,0.0,-0.035384789022631424,-0.04393959376988399,emp_length_missing=0
+Loan C: borderline,Logistic Regression,mths_since_last_record_missing,1.0,-0.01619707719667375,-0.016401694744480444,mths_since_last_record_missing=1
+Loan C: borderline,Logistic Regression,mths_since_last_major_derog_missing,1.0,-0.008823159022251566,-0.006048834241943674,mths_since_last_major_derog_missing=1
+Loan C: borderline,Logistic Regression,tot_coll_amt_missing,0.0,0.01427362024602161,0.012160283725970035,tot_coll_amt_missing=0
+Loan C: borderline,Logistic Regression,acc_open_past_24mths_missing,0.0,-0.010496037172945217,-0.015506681939960125,acc_open_past_24mths_missing=0
+Loan C: borderline,Logistic Regression,mo_sin_old_il_acct_missing,0.0,-0.010706570510909102,-0.0136359231592324,mo_sin_old_il_acct_missing=0
+Loan C: borderline,Logistic Regression,mths_since_recent_inq_missing,0.0,0.01895077252441495,0.02008713909252197,mths_since_recent_inq_missing=0
+Loan C: borderline,Logistic Regression,num_tl_120dpd_2m_missing,0.0,-0.014948156175720213,-0.017469944188208422,num_tl_120dpd_2m_missing=0
+Loan C: borderline,Logistic Regression,installment_to_income,0.0978821052631579,0.06915550480399844,-0.00046538203725769093,0.07 < installment_to_income <= 0.11
+Loan C: borderline,Logistic Regression,revol_bal_to_income,0.20770175438596492,-0.0008001378295308864,-0.0016892058190968963,0.19 < revol_bal_to_income <= 0.31
+Loan C: borderline,Logistic Regression,tot_cur_bal_to_income,2.4299473684210526,0.04171282201610758,0.003673209443317957,1.15 < tot_cur_bal_to_income <= 2.57
+Loan C: borderline,Logistic Regression,open_acc_ratio,0.2916666666666667,0.004789457176089121,-0.0003035364170354622,open_acc_ratio <= 0.37
+Loan C: borderline,SVM,term,36.0,-0.012647262572463338,-0.06613080810176154,term=36
+Loan C: borderline,SVM,int_rate,11.99,-0.019338694502743187,-0.01999776639350204,9.17 < int_rate <= 12.29
+Loan C: borderline,SVM,installment,464.94,0.0,0.0001802386695891692,360.38 < installment <= 563.17
+Loan C: borderline,SVM,emp_length,10.0,0.0,-0.0020682109078788116,6.00 < emp_length <= 10.00
+Loan C: borderline,SVM,annual_inc,57000.0,0.0,-0.0028824656271872187,44000.00 < annual_inc <= 61201.50
+Loan C: borderline,SVM,dti,7.83,-0.023612582587618867,-0.0267136215972143,dti <= 11.60
+Loan C: borderline,SVM,delinq_2yrs,0.0,0.0,-0.015713703432200993,delinq_2yrs <= 0.00
+Loan C: borderline,SVM,inq_last_6mths,1.0,0.0,0.002843389963424502,0.00 < inq_last_6mths <= 1.00
+Loan C: borderline,SVM,mths_since_last_delinq,156.0,0.0,0.0013953530004835457,32.00 < mths_since_last_delinq <= 156.00
+Loan C: borderline,SVM,mths_since_last_record,129.0,0.0,0.0,mths_since_last_record <= 129.00
+Loan C: borderline,SVM,pub_rec,0.0,0.0,-0.0010250976525942098,pub_rec <= 0.00
+Loan C: borderline,SVM,revol_bal,11839.0,0.0,-0.0006655138625055596,11175.00 < revol_bal <= 19393.25
+Loan C: borderline,SVM,revol_util,73.1,0.0,0.003607683595131421,revol_util > 72.70
+Loan C: borderline,SVM,total_acc,24.0,0.0,-0.0009065440595165558,23.00 < total_acc <= 31.00
+Loan C: borderline,SVM,collections_12_mths_ex_med,0.0,0.0,-0.023702736233216393,collections_12_mths_ex_med <= 0.00
+Loan C: borderline,SVM,tot_coll_amt,0.0,0.0,-0.003745203396237342,tot_coll_amt <= 0.00
+Loan C: borderline,SVM,total_rev_hi_lim,16200.0,0.0,0.0028492738283989157,14300.00 < total_rev_hi_lim <= 22200.00
+Loan C: borderline,SVM,acc_open_past_24mths,7.0,0.021995871389811253,0.041258028832072434,acc_open_past_24mths > 6.00
+Loan C: borderline,SVM,avg_cur_bal,23085.0,0.0,-0.00932535175642055,avg_cur_bal > 16169.50
+Loan C: borderline,SVM,bc_open_to_buy,4361.0,0.0,0.0012571645260653229,3841.00 < bc_open_to_buy <= 9421.00
+Loan C: borderline,SVM,bc_util,73.1,0.0,-0.004671821606203782,67.20 < bc_util <= 85.30
+Loan C: borderline,SVM,mo_sin_old_il_acct,82.0,0.0,0.0007729597260553596,mo_sin_old_il_acct <= 104.00
+Loan C: borderline,SVM,mo_sin_old_rev_tl_op,154.0,0.0025446259567695885,0.003793656319920223,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan C: borderline,SVM,mo_sin_rcnt_rev_tl_op,9.0,0.0,0.001702177523226051,8.00 < mo_sin_rcnt_rev_tl_op <= 15.00
+Loan C: borderline,SVM,mo_sin_rcnt_tl,3.0,0.0,0.0027249383471730886,mo_sin_rcnt_tl <= 3.00
+Loan C: borderline,SVM,mort_acc,1.0,0.0,0.002293986930183223,0.00 < mort_acc <= 1.00
+Loan C: borderline,SVM,mths_since_recent_bc,9.0,0.0,0.004103831446990188,6.00 < mths_since_recent_bc <= 14.00
+Loan C: borderline,SVM,mths_since_recent_bc_dlq,152.0,0.0,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan C: borderline,SVM,mths_since_recent_inq,3.0,0.0,0.002799105612517311,mths_since_recent_inq <= 3.00
+Loan C: borderline,SVM,mths_since_recent_revol_delinq,156.0,0.0,0.0024097288838003145,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan C: borderline,SVM,num_accts_ever_120_pd,0.0,0.0,0.002501219357237434,num_accts_ever_120_pd <= 0.00
+Loan C: borderline,SVM,num_actv_bc_tl,4.0,0.0,0.002998843246527424,3.00 < num_actv_bc_tl <= 5.00
+Loan C: borderline,SVM,num_actv_rev_tl,4.0,0.0,-0.006854947639570946,num_actv_rev_tl <= 4.00
+Loan C: borderline,SVM,num_bc_sats,4.0,0.0,0.0004658450998524005,3.00 < num_bc_sats <= 4.00
+Loan C: borderline,SVM,num_bc_tl,12.0,0.005639784665863134,0.0155700667868246,num_bc_tl > 10.00
+Loan C: borderline,SVM,num_il_tl,6.0,0.0,0.00048483221588202345,3.00 < num_il_tl <= 6.00
+Loan C: borderline,SVM,num_op_rev_tl,5.0,0.0,-0.0018676588459474246,num_op_rev_tl <= 5.00
+Loan C: borderline,SVM,num_rev_accts,17.0,0.0,0.0008593141886003257,13.00 < num_rev_accts <= 18.00
+Loan C: borderline,SVM,num_sats,7.0,0.0,0.004412225930306164,num_sats <= 8.00
+Loan C: borderline,SVM,num_tl_120dpd_2m,0.0,0.0,-0.0663340395838332,num_tl_120dpd_2m <= 0.00
+Loan C: borderline,SVM,num_tl_30dpd,0.0,0.0,0.003466002617745899,num_tl_30dpd <= 0.00
+Loan C: borderline,SVM,num_tl_90g_dpd_24m,0.0,0.0,0.007761469533720691,num_tl_90g_dpd_24m <= 0.00
+Loan C: borderline,SVM,num_tl_op_past_12m,3.0,0.005179828713732855,0.005987077635297713,2.00 < num_tl_op_past_12m <= 3.00
+Loan C: borderline,SVM,pct_tl_nvr_dlq,95.0,0.0,0.0038510288850773615,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan C: borderline,SVM,percent_bc_gt_75,50.0,0.0,-0.003807143333816627,22.20 < percent_bc_gt_75 <= 50.00
+Loan C: borderline,SVM,pub_rec_bankruptcies,0.0,0.0,-0.00012931794075427902,pub_rec_bankruptcies <= 0.00
+Loan C: borderline,SVM,tax_liens,0.0,0.0,0.0012235207546871707,tax_liens <= 0.00
+Loan C: borderline,SVM,tot_hi_cred_lim,148975.0,0.0,0.003766139820406887,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan C: borderline,SVM,total_bal_ex_mort,15914.0,0.0,-0.0001982023156569008,total_bal_ex_mort <= 20419.50
+Loan C: borderline,SVM,total_bc_limit,16200.0,0.0,-0.0019439609026366041,13800.00 < total_bc_limit <= 25500.00
+Loan C: borderline,SVM,total_il_high_credit_limit,4075.0,0.003618139212197835,0.007819848868714023,total_il_high_credit_limit <= 13937.75
+Loan C: borderline,SVM,credit_history_months,152.0,0.0,-0.00499959824449272,132.00 < credit_history_months <= 176.00
+Loan C: borderline,SVM,fico_avg,662.0,0.012054561046161297,0.013897913854172272,fico_avg <= 672.00
+Loan C: borderline,SVM,int_rate_spread,0.04567395626242643,0.0,-0.000988814231954079,-0.00 < int_rate_spread <= 0.14
+Loan C: borderline,SVM,zip_code_te,0.13904396186440676,0.0,-0.001340971120191547,0.13 < zip_code_te <= 0.15
+Loan C: borderline,SVM,addr_state_te,0.12836072850007804,0.0,-0.010197339028225939,addr_state_te <= 0.14
+Loan C: borderline,SVM,home_ownership_MORTGAGE,0.0,0.0,0.0124153905531189,home_ownership_MORTGAGE=0
+Loan C: borderline,SVM,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan C: borderline,SVM,home_ownership_OWN,1.0,0.0,0.0035092189108373497,home_ownership_OWN=1
+Loan C: borderline,SVM,home_ownership_RENT,0.0,0.0,-0.010698598960935508,home_ownership_RENT=0
+Loan C: borderline,SVM,purpose_OTHER,0.0,0.0,-0.0045911450430566455,purpose_OTHER=0
+Loan C: borderline,SVM,purpose_car,0.0,0.0,0.008489449952284015,purpose_car=0
+Loan C: borderline,SVM,purpose_credit_card,0.0,0.0,0.00808941406670887,purpose_credit_card=0
+Loan C: borderline,SVM,purpose_debt_consolidation,1.0,0.0,0.002521974662179382,purpose_debt_consolidation=1
+Loan C: borderline,SVM,purpose_home_improvement,0.0,0.0,0.004446401738387658,purpose_home_improvement=0
+Loan C: borderline,SVM,purpose_major_purchase,0.0,0.0,-0.006669289888045051,purpose_major_purchase=0
+Loan C: borderline,SVM,purpose_medical,0.0,0.0,-0.016365018624101682,purpose_medical=0
+Loan C: borderline,SVM,purpose_other,0.0,0.0,-0.004419499407734882,purpose_other=0
+Loan C: borderline,SVM,purpose_small_business,0.0,0.0,-0.06540874676808908,purpose_small_business=0
+Loan C: borderline,SVM,verification_status_Not Verified,0.0,0.0,0.0039846789977884675,verification_status_Not Verified=0
+Loan C: borderline,SVM,verification_status_Source Verified,1.0,0.0,0.006153953482054271,verification_status_Source Verified=1
+Loan C: borderline,SVM,verification_status_Verified,0.0,0.0,0.0021254568651415595,verification_status_Verified=0
+Loan C: borderline,SVM,initial_list_status_f,0.0,0.0,-0.0005485292847650542,initial_list_status_f=0
+Loan C: borderline,SVM,emp_length_missing,0.0,0.0,-0.049078929587301146,emp_length_missing=0
+Loan C: borderline,SVM,mths_since_last_record_missing,1.0,0.0,-0.007402146862587603,mths_since_last_record_missing=1
+Loan C: borderline,SVM,mths_since_last_major_derog_missing,1.0,0.0,-0.006704878754062732,mths_since_last_major_derog_missing=1
+Loan C: borderline,SVM,tot_coll_amt_missing,0.0,0.0,0.00584631686185355,tot_coll_amt_missing=0
+Loan C: borderline,SVM,acc_open_past_24mths_missing,0.0,0.0,-0.004767284993308924,acc_open_past_24mths_missing=0
+Loan C: borderline,SVM,mo_sin_old_il_acct_missing,0.0,0.0,-0.007307733495312976,mo_sin_old_il_acct_missing=0
+Loan C: borderline,SVM,mths_since_recent_inq_missing,0.0,0.0,0.012520563211390128,mths_since_recent_inq_missing=0
+Loan C: borderline,SVM,num_tl_120dpd_2m_missing,0.0,0.0,-0.012331069278500596,num_tl_120dpd_2m_missing=0
+Loan C: borderline,SVM,installment_to_income,0.0978821052631579,0.002642617857443949,-0.0005276006470403635,0.07 < installment_to_income <= 0.11
+Loan C: borderline,SVM,revol_bal_to_income,0.20770175438596492,0.0,-0.0019496031172764308,0.19 < revol_bal_to_income <= 0.31
+Loan C: borderline,SVM,tot_cur_bal_to_income,2.4299473684210526,0.0,0.0031842142336951907,1.15 < tot_cur_bal_to_income <= 2.57
+Loan C: borderline,SVM,open_acc_ratio,0.2916666666666667,0.0,-0.0017686648488127524,open_acc_ratio <= 0.37
+Loan C: borderline,Random Forest,term,36.0,-0.004427860983409496,-0.03477769355110613,term=36
+Loan C: borderline,Random Forest,int_rate,11.99,-0.019969656026165114,-0.024725715341511082,9.17 < int_rate <= 12.29
+Loan C: borderline,Random Forest,installment,464.94,0.0007508510368878844,-0.00022226074105279885,360.38 < installment <= 563.17
+Loan C: borderline,Random Forest,emp_length,10.0,4.746592819242297e-05,0.00033793538308042045,6.00 < emp_length <= 10.00
+Loan C: borderline,Random Forest,annual_inc,57000.0,-0.00037884727125793053,0.0038353759790039094,44000.00 < annual_inc <= 61201.50
+Loan C: borderline,Random Forest,dti,7.83,-0.011749417617913916,-0.011973622081423649,dti <= 11.60
+Loan C: borderline,Random Forest,delinq_2yrs,0.0,-0.00023147200715369036,-0.0019161550574209741,delinq_2yrs <= 0.00
+Loan C: borderline,Random Forest,inq_last_6mths,1.0,0.0004985609704150114,0.0018971049248603382,0.00 < inq_last_6mths <= 1.00
+Loan C: borderline,Random Forest,mths_since_last_delinq,156.0,-0.00037787063205857923,-0.0012112455390713723,32.00 < mths_since_last_delinq <= 156.00
+Loan C: borderline,Random Forest,mths_since_last_record,129.0,-0.0001404932531812741,0.0,mths_since_last_record <= 129.00
+Loan C: borderline,Random Forest,pub_rec,0.0,-8.574526904193364e-05,-0.0006053073910719434,pub_rec <= 0.00
+Loan C: borderline,Random Forest,revol_bal,11839.0,-0.000624039947913057,-0.0032474515651880562,11175.00 < revol_bal <= 19393.25
+Loan C: borderline,Random Forest,revol_util,73.1,0.0016011313081786827,0.0028011086072979225,revol_util > 72.70
+Loan C: borderline,Random Forest,total_acc,24.0,-0.00042486618805655604,0.00015845260854985347,23.00 < total_acc <= 31.00
+Loan C: borderline,Random Forest,collections_12_mths_ex_med,0.0,-1.4523212805323413e-05,0.0010952083111130024,collections_12_mths_ex_med <= 0.00
+Loan C: borderline,Random Forest,tot_coll_amt,0.0,-0.000452628573791188,-0.0033191882754499673,tot_coll_amt <= 0.00
+Loan C: borderline,Random Forest,total_rev_hi_lim,16200.0,0.0018020002273263379,0.001432959873078949,14300.00 < total_rev_hi_lim <= 22200.00
+Loan C: borderline,Random Forest,acc_open_past_24mths,7.0,0.012421967107078592,0.021080551548504835,acc_open_past_24mths > 6.00
+Loan C: borderline,Random Forest,avg_cur_bal,23085.0,-0.009421349373652625,-0.011700427530803678,avg_cur_bal > 16169.50
+Loan C: borderline,Random Forest,bc_open_to_buy,4361.0,-0.0003262037940988986,-0.0028302411076563754,3841.00 < bc_open_to_buy <= 9421.00
+Loan C: borderline,Random Forest,bc_util,73.1,-0.0007501010744936327,-3.061316737900162e-05,67.20 < bc_util <= 85.30
+Loan C: borderline,Random Forest,mo_sin_old_il_acct,82.0,0.0009824210550847005,0.003710248352776996,mo_sin_old_il_acct <= 104.00
+Loan C: borderline,Random Forest,mo_sin_old_rev_tl_op,154.0,-0.0006936075499966591,-0.00066797089816449,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan C: borderline,Random Forest,mo_sin_rcnt_rev_tl_op,9.0,0.00046871657585953686,0.0021679046162750865,8.00 < mo_sin_rcnt_rev_tl_op <= 15.00
+Loan C: borderline,Random Forest,mo_sin_rcnt_tl,3.0,0.00277918525964325,0.004796424253427479,mo_sin_rcnt_tl <= 3.00
+Loan C: borderline,Random Forest,mort_acc,1.0,1.1866947186950253e-05,0.0018282521403377718,0.00 < mort_acc <= 1.00
+Loan C: borderline,Random Forest,mths_since_recent_bc,9.0,0.001474003880962421,0.002457436515558113,6.00 < mths_since_recent_bc <= 14.00
+Loan C: borderline,Random Forest,mths_since_recent_bc_dlq,152.0,-0.00028835202309874684,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan C: borderline,Random Forest,mths_since_recent_inq,3.0,0.0012760203259322622,0.004175260925402164,mths_since_recent_inq <= 3.00
+Loan C: borderline,Random Forest,mths_since_recent_revol_delinq,156.0,-0.00011917998910563255,-0.001322874875943731,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan C: borderline,Random Forest,num_accts_ever_120_pd,0.0,-0.00016866453645506414,-0.0005038933450696119,num_accts_ever_120_pd <= 0.00
+Loan C: borderline,Random Forest,num_actv_bc_tl,4.0,-9.968041558444764e-05,0.0001980499358442175,3.00 < num_actv_bc_tl <= 5.00
+Loan C: borderline,Random Forest,num_actv_rev_tl,4.0,-0.0016626605524999556,-0.002249456588758017,num_actv_rev_tl <= 4.00
+Loan C: borderline,Random Forest,num_bc_sats,4.0,-0.00042844588806759316,-0.0015510039955520028,3.00 < num_bc_sats <= 4.00
+Loan C: borderline,Random Forest,num_bc_tl,12.0,0.0002981487128063639,0.0040845807438228045,num_bc_tl > 10.00
+Loan C: borderline,Random Forest,num_il_tl,6.0,-6.28933123899326e-05,-0.0007106370944062021,3.00 < num_il_tl <= 6.00
+Loan C: borderline,Random Forest,num_op_rev_tl,5.0,-0.0009019456827511127,-0.0029976675171134886,num_op_rev_tl <= 5.00
+Loan C: borderline,Random Forest,num_rev_accts,17.0,-0.0006837943732999791,-0.0006533832807682723,13.00 < num_rev_accts <= 18.00
+Loan C: borderline,Random Forest,num_sats,7.0,-0.0010459923185709536,0.000648052886660462,num_sats <= 8.00
+Loan C: borderline,Random Forest,num_tl_120dpd_2m,0.0,0.0,0.013010383175121338,num_tl_120dpd_2m <= 0.00
+Loan C: borderline,Random Forest,num_tl_30dpd,0.0,-6.540755333221414e-07,0.005481226318320849,num_tl_30dpd <= 0.00
+Loan C: borderline,Random Forest,num_tl_90g_dpd_24m,0.0,-4.566362575296584e-05,-0.0002921037853130444,num_tl_90g_dpd_24m <= 0.00
+Loan C: borderline,Random Forest,num_tl_op_past_12m,3.0,0.005756067249001061,0.008015608203478962,2.00 < num_tl_op_past_12m <= 3.00
+Loan C: borderline,Random Forest,pct_tl_nvr_dlq,95.0,-0.0004362489800444863,0.001348043700738762,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan C: borderline,Random Forest,percent_bc_gt_75,50.0,0.0010555232144835716,-0.0024240255297314243,22.20 < percent_bc_gt_75 <= 50.00
+Loan C: borderline,Random Forest,pub_rec_bankruptcies,0.0,-4.076347902492443e-05,-0.0012094165717263237,pub_rec_bankruptcies <= 0.00
+Loan C: borderline,Random Forest,tax_liens,0.0,-1.0454570116995126e-05,0.0018500896532040569,tax_liens <= 0.00
+Loan C: borderline,Random Forest,tot_hi_cred_lim,148975.0,-0.00013503390294406187,-0.0008346264231459638,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan C: borderline,Random Forest,total_bal_ex_mort,15914.0,0.000687817618005436,0.001364364052506527,total_bal_ex_mort <= 20419.50
+Loan C: borderline,Random Forest,total_bc_limit,16200.0,-0.0038457852764981356,-0.0070336106390344435,13800.00 < total_bc_limit <= 25500.00
+Loan C: borderline,Random Forest,total_il_high_credit_limit,4075.0,0.0005657670350500186,0.0015546663738731632,total_il_high_credit_limit <= 13937.75
+Loan C: borderline,Random Forest,credit_history_months,152.0,0.0014658500329067488,0.0017295407756450865,132.00 < credit_history_months <= 176.00
+Loan C: borderline,Random Forest,fico_avg,662.0,0.01264957043980411,0.01157036355240086,fico_avg <= 672.00
+Loan C: borderline,Random Forest,int_rate_spread,0.04567395626242643,0.00023395362523239072,-0.0010667433172750903,-0.00 < int_rate_spread <= 0.14
+Loan C: borderline,Random Forest,zip_code_te,0.13904396186440676,-0.0018048244372121216,-0.0016408742974996881,0.13 < zip_code_te <= 0.15
+Loan C: borderline,Random Forest,addr_state_te,0.12836072850007804,-0.0036891228131352314,-0.002378537073791073,addr_state_te <= 0.14
+Loan C: borderline,Random Forest,home_ownership_MORTGAGE,0.0,0.0026125761519792813,0.005935215187979119,home_ownership_MORTGAGE=0
+Loan C: borderline,Random Forest,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan C: borderline,Random Forest,home_ownership_OWN,1.0,0.0010503752515221242,0.005068287022682619,home_ownership_OWN=1
+Loan C: borderline,Random Forest,home_ownership_RENT,0.0,-0.001372247833811485,-0.0027956188437750972,home_ownership_RENT=0
+Loan C: borderline,Random Forest,purpose_OTHER,0.0,-1.2466331090372126e-05,-0.00016606640447879944,purpose_OTHER=0
+Loan C: borderline,Random Forest,purpose_car,0.0,3.018201378163311e-07,0.004586372844351986,purpose_car=0
+Loan C: borderline,Random Forest,purpose_credit_card,0.0,0.00022693332604554792,0.00105637033593716,purpose_credit_card=0
+Loan C: borderline,Random Forest,purpose_debt_consolidation,1.0,0.00023257012629224883,0.00023387787830422442,purpose_debt_consolidation=1
+Loan C: borderline,Random Forest,purpose_home_improvement,0.0,-1.4374344454715234e-05,0.0019264302342052151,purpose_home_improvement=0
+Loan C: borderline,Random Forest,purpose_major_purchase,0.0,-1.4111265264102514e-05,-0.0008236473280736435,purpose_major_purchase=0
+Loan C: borderline,Random Forest,purpose_medical,0.0,-5.497187831925979e-06,0.00041384850222839014,purpose_medical=0
+Loan C: borderline,Random Forest,purpose_other,0.0,-4.297318687167104e-05,-0.003481441603370452,purpose_other=0
+Loan C: borderline,Random Forest,purpose_small_business,0.0,-0.00010324762414886181,-0.00544764075921345,purpose_small_business=0
+Loan C: borderline,Random Forest,verification_status_Not Verified,0.0,0.0012144892963331037,0.002910493467665265,verification_status_Not Verified=0
+Loan C: borderline,Random Forest,verification_status_Source Verified,1.0,0.0003539794332439986,-0.000891957977005586,verification_status_Source Verified=1
+Loan C: borderline,Random Forest,verification_status_Verified,0.0,-0.0010399217967117943,-0.000883130476445525,verification_status_Verified=0
+Loan C: borderline,Random Forest,initial_list_status_f,0.0,-0.0004268897905402704,-0.0016463764357281018,initial_list_status_f=0
+Loan C: borderline,Random Forest,emp_length_missing,0.0,-0.0004523864223577016,-0.006968624507706681,emp_length_missing=0
+Loan C: borderline,Random Forest,mths_since_last_record_missing,1.0,-0.0001171000632418577,0.002066963905277446,mths_since_last_record_missing=1
+Loan C: borderline,Random Forest,mths_since_last_major_derog_missing,1.0,-0.00023941121313655932,-0.0007121607217999212,mths_since_last_major_derog_missing=1
+Loan C: borderline,Random Forest,tot_coll_amt_missing,0.0,-5.993079277145167e-05,-0.0016597231996326625,tot_coll_amt_missing=0
+Loan C: borderline,Random Forest,acc_open_past_24mths_missing,0.0,-2.9437695137177478e-05,-0.0007309900942138596,acc_open_past_24mths_missing=0
+Loan C: borderline,Random Forest,mo_sin_old_il_acct_missing,0.0,-7.387616667548442e-05,-0.0031510839203498396,mo_sin_old_il_acct_missing=0
+Loan C: borderline,Random Forest,mths_since_recent_inq_missing,0.0,0.00015547225580775094,0.003490812921352321,mths_since_recent_inq_missing=0
+Loan C: borderline,Random Forest,num_tl_120dpd_2m_missing,0.0,-0.00017654274040533664,-0.0008436199047595067,num_tl_120dpd_2m_missing=0
+Loan C: borderline,Random Forest,installment_to_income,0.0978821052631579,0.006520209077562967,-0.002845027189534096,0.07 < installment_to_income <= 0.11
+Loan C: borderline,Random Forest,revol_bal_to_income,0.20770175438596492,-0.0012875121567869415,-0.00351503037745026,0.19 < revol_bal_to_income <= 0.31
+Loan C: borderline,Random Forest,tot_cur_bal_to_income,2.4299473684210526,-0.0006795210511598094,0.0024310766264937426,1.15 < tot_cur_bal_to_income <= 2.57
+Loan C: borderline,Random Forest,open_acc_ratio,0.2916666666666667,-0.0025404820664396274,-0.003472114796998693,open_acc_ratio <= 0.37
+Loan C: borderline,XGBoost,term,36.0,-0.009185558993760857,-0.04769723707790136,term=36
+Loan C: borderline,XGBoost,int_rate,11.99,-0.0190552316008233,-0.01949407701141221,9.17 < int_rate <= 12.29
+Loan C: borderline,XGBoost,installment,464.94,-3.627493231126033e-05,-0.00033337600832052583,360.38 < installment <= 563.17
+Loan C: borderline,XGBoost,emp_length,10.0,-0.003123717758387158,-0.0031289916560595468,6.00 < emp_length <= 10.00
+Loan C: borderline,XGBoost,annual_inc,57000.0,0.0009583030477702418,0.002712357979212443,44000.00 < annual_inc <= 61201.50
+Loan C: borderline,XGBoost,dti,7.83,-0.020409509988801037,-0.027021659567717102,dti <= 11.60
+Loan C: borderline,XGBoost,delinq_2yrs,0.0,-0.0007764760040719608,-0.00297799247620522,delinq_2yrs <= 0.00
+Loan C: borderline,XGBoost,inq_last_6mths,1.0,-0.0011396603431373515,-0.0003089770497313875,0.00 < inq_last_6mths <= 1.00
+Loan C: borderline,XGBoost,mths_since_last_delinq,156.0,-0.0021781674114388656,-0.007498355202952132,32.00 < mths_since_last_delinq <= 156.00
+Loan C: borderline,XGBoost,mths_since_last_record,129.0,0.0003859758434422648,0.0,mths_since_last_record <= 129.00
+Loan C: borderline,XGBoost,pub_rec,0.0,-2.4045047891861888e-05,-0.00023611910286419654,pub_rec <= 0.00
+Loan C: borderline,XGBoost,revol_bal,11839.0,-0.0003142109152415808,-0.0066293838041672805,11175.00 < revol_bal <= 19393.25
+Loan C: borderline,XGBoost,revol_util,73.1,0.0016775438025458144,0.0037861303626145325,revol_util > 72.70
+Loan C: borderline,XGBoost,total_acc,24.0,-0.0009491231256763018,-0.0018332734352852246,23.00 < total_acc <= 31.00
+Loan C: borderline,XGBoost,collections_12_mths_ex_med,0.0,-9.399174599239221e-05,-0.0061129239617012995,collections_12_mths_ex_med <= 0.00
+Loan C: borderline,XGBoost,tot_coll_amt,0.0,-0.00047660529266937187,-0.001942622716784863,tot_coll_amt <= 0.00
+Loan C: borderline,XGBoost,total_rev_hi_lim,16200.0,0.0013054018395839654,0.0028366756720714986,14300.00 < total_rev_hi_lim <= 22200.00
+Loan C: borderline,XGBoost,acc_open_past_24mths,7.0,0.015876050606140325,0.03764168492079298,acc_open_past_24mths > 6.00
+Loan C: borderline,XGBoost,avg_cur_bal,23085.0,-0.007590162080660723,-0.017560680494900987,avg_cur_bal > 16169.50
+Loan C: borderline,XGBoost,bc_open_to_buy,4361.0,-0.00048629366800063143,-0.002450600465902723,3841.00 < bc_open_to_buy <= 9421.00
+Loan C: borderline,XGBoost,bc_util,73.1,-0.0052152145301031,-0.008028776953587908,67.20 < bc_util <= 85.30
+Loan C: borderline,XGBoost,mo_sin_old_il_acct,82.0,0.00039750035670574617,0.0025986912091222466,mo_sin_old_il_acct <= 104.00
+Loan C: borderline,XGBoost,mo_sin_old_rev_tl_op,154.0,-0.0008490842217039509,0.0008088484599466317,122.00 < mo_sin_old_rev_tl_op <= 164.00
+Loan C: borderline,XGBoost,mo_sin_rcnt_rev_tl_op,9.0,0.0007779289953368958,0.00797032087422854,8.00 < mo_sin_rcnt_rev_tl_op <= 15.00
+Loan C: borderline,XGBoost,mo_sin_rcnt_tl,3.0,0.005233870460299404,0.01286133559742459,mo_sin_rcnt_tl <= 3.00
+Loan C: borderline,XGBoost,mort_acc,1.0,0.0010572948748486524,0.001727641795040872,0.00 < mort_acc <= 1.00
+Loan C: borderline,XGBoost,mths_since_recent_bc,9.0,0.003809152528545563,0.007552571717710596,6.00 < mths_since_recent_bc <= 14.00
+Loan C: borderline,XGBoost,mths_since_recent_bc_dlq,152.0,-0.000648241500573415,0.0,mths_since_recent_bc_dlq <= 152.00
+Loan C: borderline,XGBoost,mths_since_recent_inq,3.0,-0.00012390779651872162,0.008584968153004337,mths_since_recent_inq <= 3.00
+Loan C: borderline,XGBoost,mths_since_recent_revol_delinq,156.0,0.0009056108370437147,0.0008478465243989343,57.00 < mths_since_recent_revol_delinq <= 156.00
+Loan C: borderline,XGBoost,num_accts_ever_120_pd,0.0,2.9476656327021814e-05,-0.002578573317907732,num_accts_ever_120_pd <= 0.00
+Loan C: borderline,XGBoost,num_actv_bc_tl,4.0,0.0006523090488742879,0.00173586895267859,3.00 < num_actv_bc_tl <= 5.00
+Loan C: borderline,XGBoost,num_actv_rev_tl,4.0,-0.001524662149872916,-0.007853243133066436,num_actv_rev_tl <= 4.00
+Loan C: borderline,XGBoost,num_bc_sats,4.0,0.0018826526015766594,0.0024814629730276214,3.00 < num_bc_sats <= 4.00
+Loan C: borderline,XGBoost,num_bc_tl,12.0,0.0022509966809606836,0.015419768672950585,num_bc_tl > 10.00
+Loan C: borderline,XGBoost,num_il_tl,6.0,0.0017553611614637393,0.0027545737114033114,3.00 < num_il_tl <= 6.00
+Loan C: borderline,XGBoost,num_op_rev_tl,5.0,-0.00014054417035681415,-0.004198251399652402,num_op_rev_tl <= 5.00
+Loan C: borderline,XGBoost,num_rev_accts,17.0,-0.002708628936182121,0.0001479669314698395,13.00 < num_rev_accts <= 18.00
+Loan C: borderline,XGBoost,num_sats,7.0,0.0004490382973127083,0.002945167449614662,num_sats <= 8.00
+Loan C: borderline,XGBoost,num_tl_120dpd_2m,0.0,0.0,0.020224512732750922,num_tl_120dpd_2m <= 0.00
+Loan C: borderline,XGBoost,num_tl_30dpd,0.0,0.0,0.017826622666943955,num_tl_30dpd <= 0.00
+Loan C: borderline,XGBoost,num_tl_90g_dpd_24m,0.0,1.667790527537405e-05,0.0017688612348069135,num_tl_90g_dpd_24m <= 0.00
+Loan C: borderline,XGBoost,num_tl_op_past_12m,3.0,0.005623508200450252,0.007723243892410237,2.00 < num_tl_op_past_12m <= 3.00
+Loan C: borderline,XGBoost,pct_tl_nvr_dlq,95.0,0.00010340768553594997,0.0019875563198795037,92.50 < pct_tl_nvr_dlq <= 98.00
+Loan C: borderline,XGBoost,percent_bc_gt_75,50.0,0.004082393302390732,-0.0012401795897362218,22.20 < percent_bc_gt_75 <= 50.00
+Loan C: borderline,XGBoost,pub_rec_bankruptcies,0.0,-3.5082634015846944e-05,-0.001721098357188438,pub_rec_bankruptcies <= 0.00
+Loan C: borderline,XGBoost,tax_liens,0.0,-1.4343542265936311e-05,0.0016591298862423495,tax_liens <= 0.00
+Loan C: borderline,XGBoost,tot_hi_cred_lim,148975.0,-0.0017217625550509025,0.0014123713875502624,97080.00 < tot_hi_cred_lim <= 212326.50
+Loan C: borderline,XGBoost,total_bal_ex_mort,15914.0,-0.000947389587123425,-0.0001440946238069104,total_bal_ex_mort <= 20419.50
+Loan C: borderline,XGBoost,total_bc_limit,16200.0,-0.0066839818037821176,-0.00897696322498976,13800.00 < total_bc_limit <= 25500.00
+Loan C: borderline,XGBoost,total_il_high_credit_limit,4075.0,0.00483421001485418,0.008335354195478518,total_il_high_credit_limit <= 13937.75
+Loan C: borderline,XGBoost,credit_history_months,152.0,0.002750405348354931,0.003938553222785952,132.00 < credit_history_months <= 176.00
+Loan C: borderline,XGBoost,fico_avg,662.0,0.018812816689029135,0.02395758758541523,fico_avg <= 672.00
+Loan C: borderline,XGBoost,int_rate_spread,0.04567395626242643,0.008114809147551097,0.006710073167559418,-0.00 < int_rate_spread <= 0.14
+Loan C: borderline,XGBoost,zip_code_te,0.13904396186440676,-0.0007508891507226573,0.00020996675224227367,0.13 < zip_code_te <= 0.15
+Loan C: borderline,XGBoost,addr_state_te,0.12836072850007804,-0.0138952860719629,-0.015085684799370325,addr_state_te <= 0.14
+Loan C: borderline,XGBoost,home_ownership_MORTGAGE,0.0,0.0028290409294517422,0.010453073632348337,home_ownership_MORTGAGE=0
+Loan C: borderline,XGBoost,home_ownership_OTHER,0.0,0.0,0.0,home_ownership_OTHER=0
+Loan C: borderline,XGBoost,home_ownership_OWN,1.0,0.00036971583493821585,0.007474452996582541,home_ownership_OWN=1
+Loan C: borderline,XGBoost,home_ownership_RENT,0.0,-0.003927006713506829,-0.012134826279655599,home_ownership_RENT=0
+Loan C: borderline,XGBoost,purpose_OTHER,0.0,-2.230562187752223e-06,0.0014834566331266038,purpose_OTHER=0
+Loan C: borderline,XGBoost,purpose_car,0.0,0.0,0.010742787651810646,purpose_car=0
+Loan C: borderline,XGBoost,purpose_credit_card,0.0,0.0005314595046729143,0.0029653186748570814,purpose_credit_card=0
+Loan C: borderline,XGBoost,purpose_debt_consolidation,1.0,0.0005569655963943998,0.0008548523241989042,purpose_debt_consolidation=1
+Loan C: borderline,XGBoost,purpose_home_improvement,0.0,0.00014648658422414273,0.004380400948575557,purpose_home_improvement=0
+Loan C: borderline,XGBoost,purpose_major_purchase,0.0,0.0,-0.002311631590280297,purpose_major_purchase=0
+Loan C: borderline,XGBoost,purpose_medical,0.0,-0.00014511121048056924,-0.00958366088961185,purpose_medical=0
+Loan C: borderline,XGBoost,purpose_other,0.0,3.4543413567957678e-06,-0.0027685899109022106,purpose_other=0
+Loan C: borderline,XGBoost,purpose_small_business,0.0,-0.0009119392790895997,-0.04298831665674123,purpose_small_business=0
+Loan C: borderline,XGBoost,verification_status_Not Verified,0.0,0.0011390025418872762,0.004308979567120566,verification_status_Not Verified=0
+Loan C: borderline,XGBoost,verification_status_Source Verified,1.0,0.0022808600640876124,0.0027332936463718366,verification_status_Source Verified=1
+Loan C: borderline,XGBoost,verification_status_Verified,0.0,0.00036063094157271327,0.0024951693803901844,verification_status_Verified=0
+Loan C: borderline,XGBoost,initial_list_status_f,0.0,-0.0003349214993879437,-0.002491021765206757,initial_list_status_f=0
+Loan C: borderline,XGBoost,emp_length_missing,0.0,-0.003175110812321702,-0.03414352860174446,emp_length_missing=0
+Loan C: borderline,XGBoost,mths_since_last_record_missing,1.0,-2.911640555785668e-06,0.00277171556272353,mths_since_last_record_missing=1
+Loan C: borderline,XGBoost,mths_since_last_major_derog_missing,1.0,-7.238410002034622e-05,-0.0007581428565602503,mths_since_last_major_derog_missing=1
+Loan C: borderline,XGBoost,tot_coll_amt_missing,0.0,-3.450240612095053e-05,-0.0028059689495506,tot_coll_amt_missing=0
+Loan C: borderline,XGBoost,acc_open_past_24mths_missing,0.0,-5.813860785201787e-06,0.0002750535523317762,acc_open_past_24mths_missing=0
+Loan C: borderline,XGBoost,mo_sin_old_il_acct_missing,0.0,-1.8063572422373282e-05,-0.0035755361879663164,mo_sin_old_il_acct_missing=0
+Loan C: borderline,XGBoost,mths_since_recent_inq_missing,0.0,0.00026334319421019554,0.008570346756174681,mths_since_recent_inq_missing=0
+Loan C: borderline,XGBoost,num_tl_120dpd_2m_missing,0.0,-0.0002516561186412563,-0.0033083640097984444,num_tl_120dpd_2m_missing=0
+Loan C: borderline,XGBoost,installment_to_income,0.0978821052631579,0.009080808376748652,-1.5265124769966518e-05,0.07 < installment_to_income <= 0.11
+Loan C: borderline,XGBoost,revol_bal_to_income,0.20770175438596492,-0.0036528964788411934,-0.0100472416598165,0.19 < revol_bal_to_income <= 0.31
+Loan C: borderline,XGBoost,tot_cur_bal_to_income,2.4299473684210526,0.0015833067201697203,0.0032299420965740612,1.15 < tot_cur_bal_to_income <= 2.57
+Loan C: borderline,XGBoost,open_acc_ratio,0.2916666666666667,-0.003708327775927786,-0.005628425970805044,open_acc_ratio <= 0.37

@@ -1,0 +1,9 @@
+,Share of |attribution| on protected attributes
+SHAP | Logistic Regression,0.1065
+LIME | Logistic Regression,0.254
+SHAP | SVM,0.1025
+LIME | SVM,0.2429
+SHAP | Random Forest,0.027
+LIME | Random Forest,0.0997
+SHAP | XGBoost,0.0778
+LIME | XGBoost,0.2647

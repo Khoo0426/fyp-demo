@@ -1,0 +1,94 @@
+(+) raises default risk, (-) lowers it
+======================================================================
+Loan A: high risk (defaulted)   (test row 27074, actual: DEFAULT)
+
+
+  Logistic Regression: PD = 32.5% -> Reject
+    SHAP top 5: int_rate (+); dti (+); fico_avg (+); percent_bc_gt_75 (+); installment_to_income (+)
+    LIME top 5: int_rate > 14.99 (+); term=36 (-); purpose_small_business=0 (-); emp_length_missing=0 (-); num_tl_120dpd_2m <= 0.00 (+)
+    Shared top-5 features: 1 of 5
+    Quality  SHAP: deletion 0.234, faithfulness 0.950, repeat Jaccard 1.00
+             LIME: deletion 0.287, faithfulness 0.598, repeat Jaccard 0.80
+
+  SVM: PD = 33.0% -> Reject
+    SHAP top 5: int_rate (+); dti (+); percent_bc_gt_75 (+); installment_to_income (+); fico_avg (+)
+    LIME top 5: term=36 (-); int_rate > 14.99 (+); num_tl_120dpd_2m <= 0.00 (-); purpose_small_business=0 (-); emp_length_missing=0 (-)
+    Shared top-5 features: 1 of 5
+    Quality  SHAP: deletion 0.082, faithfulness 0.891, repeat Jaccard 0.74
+             LIME: deletion 0.320, faithfulness 0.394, repeat Jaccard 0.80
+
+  Random Forest: PD = 27.4% -> Reject
+    SHAP top 5: int_rate (+); dti (+); fico_avg (+); annual_inc (+); revol_bal_to_income (+)
+    LIME top 5: int_rate > 14.99 (+); term=36 (-); installment_to_income > 0.11 (+); dti > 23.12 (+); fico_avg <= 672.00 (+)
+    Shared top-5 features: 3 of 5
+    Quality  SHAP: deletion 0.239, faithfulness 0.898, repeat Jaccard 1.00
+             LIME: deletion 0.369, faithfulness 0.714, repeat Jaccard 0.77
+
+  XGBoost: PD = 33.3% -> Reject
+    SHAP top 5: int_rate (+); dti (+); revol_bal_to_income (+); installment_to_income (+); total_il_high_credit_limit (+)
+    LIME top 5: int_rate > 14.99 (+); term=36 (-); purpose_small_business=0 (-); emp_length_missing=0 (-); dti > 23.12 (+)
+    Shared top-5 features: 2 of 5
+    Quality  SHAP: deletion 0.166, faithfulness 0.915, repeat Jaccard 1.00
+             LIME: deletion 0.340, faithfulness 0.656, repeat Jaccard 1.00
+======================================================================
+Loan B: low risk (repaid)   (test row 19786, actual: REPAID)
+
+
+  Logistic Regression: PD = 4.1% -> Approve
+    SHAP top 5: int_rate (-); total_il_high_credit_limit (-); annual_inc (+); total_bc_limit (-); tot_hi_cred_lim (-)
+    LIME top 5: term=36 (-); emp_length_missing=0 (-); purpose_small_business=0 (-); int_rate <= 9.17 (-); num_tl_120dpd_2m <= 0.00 (+)
+    Shared top-5 features: 1 of 5
+    Quality  SHAP: deletion 0.326, faithfulness 0.968, repeat Jaccard 1.00
+             LIME: deletion 0.552, faithfulness 0.353, repeat Jaccard 0.73
+
+  SVM: PD = 4.6% -> Approve
+    SHAP top 5: int_rate (-); tot_hi_cred_lim (-); total_bc_limit (-); total_il_high_credit_limit (-); installment_to_income (-)
+    LIME top 5: num_tl_120dpd_2m <= 0.00 (-); term=36 (-); purpose_small_business=0 (-); emp_length_missing=0 (-); int_rate <= 9.17 (-)
+    Shared top-5 features: 1 of 5
+    Quality  SHAP: deletion 0.063, faithfulness 0.823, repeat Jaccard 0.77
+             LIME: deletion 0.629, faithfulness 0.411, repeat Jaccard 0.87
+
+  Random Forest: PD = 3.7% -> Approve
+    SHAP top 5: int_rate (-); fico_avg (-); avg_cur_bal (-); tot_hi_cred_lim (-); bc_open_to_buy (-)
+    LIME top 5: int_rate <= 9.17 (-); term=36 (-); avg_cur_bal > 16169.50 (-); num_tl_op_past_12m > 3.00 (+); 0.05 < installment_to_income <= 0.07 (-)
+    Shared top-5 features: 2 of 5
+    Quality  SHAP: deletion 0.143, faithfulness 0.858, repeat Jaccard 1.00
+             LIME: deletion 0.334, faithfulness 0.612, repeat Jaccard 0.77
+
+  XGBoost: PD = 3.3% -> Approve
+    SHAP top 5: int_rate (-); num_bc_tl (+); total_bc_limit (-); tot_hi_cred_lim (-); avg_cur_bal (-)
+    LIME top 5: int_rate <= 9.17 (-); term=36 (-); purpose_small_business=0 (-); emp_length_missing=0 (-); avg_cur_bal > 16169.50 (-)
+    Shared top-5 features: 2 of 5
+    Quality  SHAP: deletion 0.463, faithfulness 0.966, repeat Jaccard 1.00
+             LIME: deletion 0.618, faithfulness 0.616, repeat Jaccard 0.67
+======================================================================
+Loan C: borderline   (test row 22182, actual: REPAID)
+
+
+  Logistic Regression: PD = 15.1% -> Reject
+    SHAP top 5: fico_avg (+); dti (-); acc_open_past_24mths (+); total_il_high_credit_limit (+); addr_state_te (-)
+    LIME top 5: term=36 (-); purpose_small_business=0 (-); num_tl_120dpd_2m <= 0.00 (+); emp_length_missing=0 (-); acc_open_past_24mths > 6.00 (+)
+    Shared top-5 features: 1 of 5
+    Quality  SHAP: deletion 0.279, faithfulness 0.898, repeat Jaccard 1.00
+             LIME: deletion 0.583, faithfulness 0.409, repeat Jaccard 0.77
+
+  SVM: PD = 14.4% -> Reject
+    SHAP top 5: dti (-); acc_open_past_24mths (+); int_rate (-); term (-); fico_avg (+)
+    LIME top 5: num_tl_120dpd_2m <= 0.00 (-); term=36 (-); purpose_small_business=0 (-); emp_length_missing=0 (-); acc_open_past_24mths > 6.00 (+)
+    Shared top-5 features: 2 of 5
+    Quality  SHAP: deletion 0.214, faithfulness 0.680, repeat Jaccard 1.00
+             LIME: deletion 0.769, faithfulness 0.377, repeat Jaccard 0.87
+
+  Random Forest: PD = 13.3% -> Approve
+    SHAP top 5: int_rate (-); fico_avg (+); acc_open_past_24mths (+); dti (-); avg_cur_bal (-)
+    LIME top 5: term=36 (-); 9.17 < int_rate <= 12.29 (-); acc_open_past_24mths > 6.00 (+); num_tl_120dpd_2m <= 0.00 (+); dti <= 11.60 (-)
+    Shared top-5 features: 3 of 5
+    Quality  SHAP: deletion 0.784, faithfulness 0.858, repeat Jaccard 1.00
+             LIME: deletion 1.099, faithfulness 0.512, repeat Jaccard 0.62
+
+  XGBoost: PD = 13.5% -> Approve
+    SHAP top 5: dti (-); int_rate (-); fico_avg (+); acc_open_past_24mths (+); addr_state_te (-)
+    LIME top 5: term=36 (-); purpose_small_business=0 (-); acc_open_past_24mths > 6.00 (+); emp_length_missing=0 (-); dti <= 11.60 (-)
+    Shared top-5 features: 2 of 5
+    Quality  SHAP: deletion -1.387, faithfulness 0.829, repeat Jaccard 1.00
+             LIME: deletion -0.240, faithfulness 0.429, repeat Jaccard 0.70

@@ -1,0 +1,14 @@
+Model,Method,Deletion AUC ↓,Insertion AUC ↑,Faithfulness corr ↑,Effective complexity ↓,Jaccard repeated ↑,Spearman repeated ↑,Jaccard perturbed ↑,Spearman perturbed ↑,Jaccard cross-model ↑,Spearman cross-model ↑,Seconds per loan ↓
+Logistic Regression,LIME,0.421,0.576,0.501,31.64,0.684,0.815,0.674,0.803,0.604,0.596,0.246
+Logistic Regression,Random,0.894,0.092,-0.008,,,,,,,,
+Logistic Regression,SHAP,0.193,0.807,0.953,28.61,1.0,1.0,0.953,0.994,0.463,0.689,0.0
+Logistic Regression,SHAP (Kernel),0.205,0.764,0.924,27.19,0.991,0.998,0.951,0.992,0.48,0.71,0.129
+Random Forest,LIME,0.314,0.738,0.591,27.31,0.611,0.639,0.601,0.634,0.368,0.482,0.622
+Random Forest,Random,0.899,0.111,-0.008,,,,,,,,
+Random Forest,SHAP,0.199,0.837,0.882,24.3,1.0,1.0,0.836,0.975,0.432,0.653,0.484
+SVM,LIME,0.482,0.549,0.442,27.94,0.734,0.795,0.707,0.781,0.547,0.629,0.819
+SVM,Random,0.908,0.095,-0.007,,,,,,,,
+SVM,SHAP,0.266,0.751,0.903,25.5,0.979,0.995,0.93,0.99,0.467,0.712,4.959
+XGBoost,LIME,0.347,0.75,0.495,28.24,0.745,0.689,0.729,0.678,0.611,0.554,0.381
+XGBoost,Random,0.864,0.136,0.007,,,,,,,,
+XGBoost,SHAP,0.151,0.905,0.892,28.42,1.0,1.0,0.851,0.976,0.457,0.682,0.056

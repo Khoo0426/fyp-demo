@@ -1,0 +1,13 @@
+Loan,Test row,Model,PD,Threshold,Decision,Actual
+Loan A: high risk (defaulted),27074,Logistic Regression,0.32517002127615796,0.13678455791856622,Reject,Default
+Loan A: high risk (defaulted),27074,SVM,0.32966760625897323,0.12260518881595968,Reject,Default
+Loan A: high risk (defaulted),27074,Random Forest,0.27440676495454586,0.1510635409177365,Reject,Default
+Loan A: high risk (defaulted),27074,XGBoost,0.33312857151031494,0.1354421228170395,Reject,Default
+Loan B: low risk (repaid),19786,Logistic Regression,0.041062682082817756,0.13678455791856622,Approve,Repaid
+Loan B: low risk (repaid),19786,SVM,0.04644747406982593,0.12260518881595968,Approve,Repaid
+Loan B: low risk (repaid),19786,Random Forest,0.03718814577813125,0.1510635409177365,Approve,Repaid
+Loan B: low risk (repaid),19786,XGBoost,0.03306514024734497,0.1354421228170395,Approve,Repaid
+Loan C: borderline,22182,Logistic Regression,0.15140945249492974,0.13678455791856622,Reject,Repaid
+Loan C: borderline,22182,SVM,0.14426664365819955,0.12260518881595968,Reject,Repaid
+Loan C: borderline,22182,Random Forest,0.1332261107683439,0.1510635409177365,Approve,Repaid
+Loan C: borderline,22182,XGBoost,0.1354416459798813,0.1354421228170395,Approve,Repaid
