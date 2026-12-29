@@ -195,23 +195,28 @@ with tab1:
             st.caption("Random = random attributions (a sanity check: real explanations should clearly beat it). "
                        "Stability = 5 runs with different random seeds.")
 
-            q1, q2 = st.columns(2)
-            cc = cur[(cur["Loan"] == loan) & (cur["Model"] == model_name)]
-            base_pd = float(cc["Baseline PD"].iloc[0])
-            with q1:
-                st.markdown("**Deletion**: remove the top features one by one (drops faster = more faithful)")
-                st.pyplot(curve_chart(cc, "Deletion PD", "Deletion"))
-            with q2:
-                st.markdown("**Insertion**: add the top features back one by one (rises faster = more faithful)")
-                st.pyplot(curve_chart(cc, "Insertion PD", "Insertion"))
-            with st.expander("All values of the deletion and insertion curves"):
-                tbl = cc.pivot(index="Features removed", columns="Method", values=["Deletion PD", "Insertion PD"])
-                st.dataframe(tbl.style.format("{:.1%}"), use_container_width=True)
-            st.caption(f"Y-axis = probability of default. 'Removed' features are set to their training median. "
-                       f"This loan's PD is {row['PD']:.1%}; with every feature at the median the PD is {base_pd:.1%}.")
-            if abs(row["PD"] - base_pd) < 0.05:
-                st.caption("This loan's PD is close to the all-median PD, so there is little to remove and the "
-                           "normalised deletion/insertion AUC is unreliable for this single loan.")
+            if "Baseline PD" not in cur.columns:
+                st.warning("demo_curves.csv is from an older version. Run `python make_demo.py` again and "
+                           "upload the new demo_curves.csv and demo_metrics.csv to the results folder.")
+            else:
+                q1, q2 = st.columns(2)
+                cc = cur[(cur["Loan"] == loan) & (cur["Model"] == model_name)]
+                base_pd = float(cc["Baseline PD"].iloc[0])
+                with q1:
+                    st.markdown("**Deletion**: remove the top features one by one (drops faster = more faithful)")
+                    st.pyplot(curve_chart(cc, "Deletion PD", "Deletion"))
+                with q2:
+                    st.markdown("**Insertion**: add the top features back one by one (rises faster = more faithful)")
+                    st.pyplot(curve_chart(cc, "Insertion PD", "Insertion"))
+                with st.expander("All values of the deletion and insertion curves"):
+                    tbl = cc.pivot(index="Features removed", columns="Method", values=["Deletion PD", "Insertion PD"])
+                    st.dataframe(tbl.style.format("{:.1%}"), use_container_width=True)
+                st.caption(f"Y-axis = probability of default. 'Removed' features are set to their training median. "
+                           f"This loan's PD is {row['PD']:.1%}; with every feature at the median the PD is {base_pd:.1%}.")
+                if abs(row["PD"] - base_pd) < 0.05:
+                    st.caption("This loan's PD is close to the all-median PD, so there is little to remove and the "
+                               "normalised deletion/insertion AUC is unreliable for this single loan.")
+
 
         with st.expander("Feature values and LIME rules for the top 10 features"):
             top = e.reindex(e["SHAP"].abs().sort_values(ascending=False).index)[:10]
