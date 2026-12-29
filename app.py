@@ -23,6 +23,82 @@ def load_table(name, **kw):
     return pd.read_csv(os.path.join(RES_DIR, name), **kw)
 
 
+METHOD_COLORS = {"SHAP": "#257de0", "LIME": "#f47230", "Random": "#9e9e9e", "SHAP (Kernel)": "#7fb3ee"}
+
+
+def num(v, signed=False, pct=False):
+    """Readable number for labels."""
+    if v is None or (isinstance(v, float) and np.isnan(v)):
+        return ""
+    if pct:
+        return f"{v:.1%}"
+    a = abs(v)
+    f = "{:+.3f}" if signed else "{:.3f}"
+    if 0 < a < 0.001:
+        f = "{:+.1e}" if signed else "{:.1e}"
+    elif a >= 100:
+        f = "{:+.0f}" if signed else "{:.0f}"
+    return f.format(v)
+
+
+def grouped_bar(df, ylabel="", pct=False):
+    """df: rows = models, columns = methods. Grouped bars with the value on top of each bar."""
+    df = df.dropna(how="all", axis=1)
+    methods = list(df.columns)
+    x = np.arange(len(df))
+    w = 0.8 / len(methods)
+    fig, ax = plt.subplots(figsize=(8, 3.6))
+    for k, m in enumerate(methods):
+        bars = ax.bar(x + (k - (len(methods) - 1) / 2) * w, df[m].values, w * 0.92,
+                      label=m, color=METHOD_COLORS.get(m, "#888888"))
+        for b, v in zip(bars, df[m].values):
+            if not np.isnan(v):
+                ax.text(b.get_x() + b.get_width() / 2, v, num(v, pct=pct), ha="center",
+                        va="bottom" if v >= 0 else "top", fontsize=7.5, color="#333333")
+    ax.set_xticks(x)
+    ax.set_xticklabels(df.index, fontsize=9)
+    ax.set_ylabel(ylabel, fontsize=9)
+    if pct:
+        ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    ax.axhline(0, color="#999999", linewidth=0.8)
+    ax.margins(y=0.15)
+    ax.legend(fontsize=8, frameon=False, ncol=len(methods), loc="upper center", bbox_to_anchor=(0.5, 1.12))
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
+def curve_chart(cc, col, title):
+    """Deletion / insertion curves in probability of default, with labels at 0, 5, 10 and 20 features."""
+    fig, ax = plt.subplots(figsize=(5.5, 3.6))
+    start_done = False
+    for m, g in cc.groupby("Method"):
+        g = g.sort_values("Features removed")
+        ax.plot(g["Features removed"], g[col], marker="o", markersize=3, linewidth=2 if m != "Random" else 1.2,
+                color=METHOD_COLORS.get(m, "#888888"), label=m)
+        for k in (0, 5, 10, 20):
+            r = g[g["Features removed"] == k]
+            if k == 0 and start_done:          # all lines start at the same point: label it once
+                continue
+            if len(r):
+                ax.annotate(f"{float(r[col].iloc[0]):.1%}", (k, float(r[col].iloc[0])),
+                            textcoords="offset points", xytext=(0, 6), ha="center", fontsize=7,
+                            color=METHOD_COLORS.get(m, "#888888"))
+        start_done = True
+    ax.set_xlabel("Number of top features changed", fontsize=8)
+    ax.set_ylabel("Probability of default", fontsize=8)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    ax.set_xticks([0, 5, 10, 15, 20])
+    ax.set_title(title, fontsize=10)
+    ax.tick_params(labelsize=8)
+    ax.legend(fontsize=8, frameon=False)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
 def bar_chart(names, values, title, order=None):
     """order: list of feature positions, most important first. Default = top 10 by size."""
     if order is None:
@@ -30,8 +106,15 @@ def bar_chart(names, values, title, order=None):
     order = list(order)[::-1]          # reversed so the first feature is drawn at the top
     fig, ax = plt.subplots(figsize=(5.5, max(4, 0.22 * len(order))))
     colors = ["#c0392b" if values[i] > 0 else "#2e6fb5" for i in order]
-    ax.barh([names[i] for i in order], values[order], color=colors, height=0.6)
+    vals = values[order]
+    ax.barh([names[i] for i in order], vals, color=colors, height=0.6)
     ax.axvline(0, color="#999999", linewidth=0.8)
+    span = max(np.abs(vals).max(), 1e-9)
+    for y, v in enumerate(vals):                      # value label at the end of each bar
+        ax.text(v + (0.02 * span if v >= 0 else -0.02 * span), y, num(v, signed=True),
+                va="center", ha="left" if v >= 0 else "right", fontsize=7, color="#333333")
+    lo, hi = min(vals.min(), 0), max(vals.max(), 0)
+    ax.set_xlim(lo - 0.3 * span if lo < 0 else lo, hi + 0.3 * span if hi > 0 else hi)
     ax.set_title(title, fontsize=11)
     ax.set_xlabel("Contribution  (red = raises default risk, blue = lowers it)", fontsize=8)
     ax.tick_params(labelsize=8)
@@ -114,15 +197,21 @@ with tab1:
 
             q1, q2 = st.columns(2)
             cc = cur[(cur["Loan"] == loan) & (cur["Model"] == model_name)]
+            base_pd = float(cc["Baseline PD"].iloc[0])
             with q1:
-                st.markdown("**Deletion curve** (drops faster = more faithful)")
-                st.line_chart(cc.pivot(index="Features removed", columns="Method", values="Deletion"))
+                st.markdown("**Deletion**: remove the top features one by one (drops faster = more faithful)")
+                st.pyplot(curve_chart(cc, "Deletion PD", "Deletion"))
             with q2:
-                st.markdown("**Insertion curve** (rises faster = more faithful)")
-                st.line_chart(cc.pivot(index="Features removed", columns="Method", values="Insertion"))
-            st.caption("The most important features are replaced with their median value one at a time, "
-                       "and the change in the model's prediction is tracked (1 = original prediction, "
-                       "0 = prediction when all features are at the median).")
+                st.markdown("**Insertion**: add the top features back one by one (rises faster = more faithful)")
+                st.pyplot(curve_chart(cc, "Insertion PD", "Insertion"))
+            with st.expander("All values of the deletion and insertion curves"):
+                tbl = cc.pivot(index="Features removed", columns="Method", values=["Deletion PD", "Insertion PD"])
+                st.dataframe(tbl.style.format("{:.1%}"), use_container_width=True)
+            st.caption(f"Y-axis = probability of default. 'Removed' features are set to their training median. "
+                       f"This loan's PD is {row['PD']:.1%}; with every feature at the median the PD is {base_pd:.1%}.")
+            if abs(row["PD"] - base_pd) < 0.05:
+                st.caption("This loan's PD is close to the all-median PD, so there is little to remove and the "
+                           "normalised deletion/insertion AUC is unreliable for this single loan.")
 
         with st.expander("Feature values and LIME rules for the top 10 features"):
             top = e.reindex(e["SHAP"].abs().sort_values(ascending=False).index)[:10]
@@ -141,7 +230,7 @@ with tab2:
 
     metric = st.selectbox("Compare a metric", [c for c in summ.columns if c not in ("Model", "Method")])
     chart = summ[summ["Method"] != "Random"].pivot(index="Model", columns="Method", values=metric)
-    st.bar_chart(chart)
+    st.pyplot(grouped_bar(chart, metric))
 
     st.markdown("""
 **Key findings**
@@ -167,7 +256,7 @@ with tab3:
     attr = st.selectbox("Protected attribute", ["Sex", "Age", "Education", "Marriage"])
     met = st.selectbox("Metric", sorted(tests["Metric"].unique()))
     sub = tests[(tests["Attribute"] == attr) & (tests["Metric"] == met)]
-    st.bar_chart(sub.pivot(index="Model", columns="Method", values="Gap"))
+    st.pyplot(grouped_bar(sub.pivot(index="Model", columns="Method", values="Gap"), f"Group gap ({met})"))
     st.caption("Group gap = highest group mean − lowest group mean. Smaller means more equal.")
 
     st.markdown("**Share of attribution given to protected attributes**")
@@ -175,5 +264,6 @@ with tab3:
     share.columns = ["Share"]
     share["Method"] = [i.split(" | ")[0] for i in share.index]
     share["Model"] = [i.split(" | ")[1] for i in share.index]
-    st.bar_chart(share.pivot(index="Model", columns="Method", values="Share"))
+    st.pyplot(grouped_bar(share.pivot(index="Model", columns="Method", values="Share"),
+                          "Share of total |attribution|", pct=True))
     st.caption("LIME placed 2.4–3.7 times more weight on sex, age, education and marital status than SHAP.")
